@@ -1,0 +1,4395 @@
+{
+  "sheets": {
+    "Empleados": [
+      {
+        "Nombre": "Colaborador 01",
+        "Departamento": "Operaciones",
+        "Cargo": "Coordinador",
+        "Salario": 1825,
+        "Años": 12,
+        "Productividad (%)": 77,
+        "Satisfacción": 7,
+        "Horas Extras": 14
+      },
+      {
+        "Nombre": "Colaborador 02",
+        "Departamento": "Operaciones",
+        "Cargo": "Coordinador",
+        "Salario": 2492,
+        "Años": 12,
+        "Productividad (%)": 94,
+        "Satisfacción": 6,
+        "Horas Extras": 37
+      },
+      {
+        "Nombre": "Colaborador 03",
+        "Departamento": "Ventas",
+        "Cargo": "Ejecutivo",
+        "Salario": 2691,
+        "Años": 4,
+        "Productividad (%)": 74,
+        "Satisfacción": 10,
+        "Horas Extras": 38
+      },
+      {
+        "Nombre": "Colaborador 04",
+        "Departamento": "Marketing",
+        "Cargo": "Especialista",
+        "Salario": 3966,
+        "Años": 11,
+        "Productividad (%)": 94,
+        "Satisfacción": 9,
+        "Horas Extras": 14
+      },
+      {
+        "Nombre": "Colaborador 05",
+        "Departamento": "Marketing",
+        "Cargo": "Gerente",
+        "Salario": 5657,
+        "Años": 14,
+        "Productividad (%)": 60,
+        "Satisfacción": 7,
+        "Horas Extras": 27
+      },
+      {
+        "Nombre": "Colaborador 06",
+        "Departamento": "Tecnología",
+        "Cargo": "Desarrollador",
+        "Salario": 2020,
+        "Años": 13,
+        "Productividad (%)": 81,
+        "Satisfacción": 6,
+        "Horas Extras": 5
+      },
+      {
+        "Nombre": "Colaborador 07",
+        "Departamento": "Ventas",
+        "Cargo": "Gerente",
+        "Salario": 5735,
+        "Años": 6,
+        "Productividad (%)": 98,
+        "Satisfacción": 8,
+        "Horas Extras": 2
+      },
+      {
+        "Nombre": "Colaborador 08",
+        "Departamento": "Marketing",
+        "Cargo": "Especialista",
+        "Salario": 3275,
+        "Años": 2,
+        "Productividad (%)": 95,
+        "Satisfacción": 8,
+        "Horas Extras": 40
+      },
+      {
+        "Nombre": "Colaborador 09",
+        "Departamento": "Tecnología",
+        "Cargo": "Líder Técnico",
+        "Salario": 4393,
+        "Años": 12,
+        "Productividad (%)": 64,
+        "Satisfacción": 6,
+        "Horas Extras": 14
+      },
+      {
+        "Nombre": "Colaborador 10",
+        "Departamento": "Ventas",
+        "Cargo": "Ejecutivo",
+        "Salario": 2706,
+        "Años": 7,
+        "Productividad (%)": 77,
+        "Satisfacción": 9,
+        "Horas Extras": 40
+      },
+      {
+        "Nombre": "Colaborador 11",
+        "Departamento": "RRHH",
+        "Cargo": "Gerente",
+        "Salario": 4727,
+        "Años": 4,
+        "Productividad (%)": 77,
+        "Satisfacción": 6,
+        "Horas Extras": 38
+      },
+      {
+        "Nombre": "Colaborador 12",
+        "Departamento": "Marketing",
+        "Cargo": "Community Manager",
+        "Salario": 2050,
+        "Años": 3,
+        "Productividad (%)": 89,
+        "Satisfacción": 9,
+        "Horas Extras": 17
+      },
+      {
+        "Nombre": "Colaborador 13",
+        "Departamento": "RRHH",
+        "Cargo": "Coordinador",
+        "Salario": 2132,
+        "Años": 14,
+        "Productividad (%)": 63,
+        "Satisfacción": 7,
+        "Horas Extras": 2
+      },
+      {
+        "Nombre": "Colaborador 14",
+        "Departamento": "Finanzas",
+        "Cargo": "Analista",
+        "Salario": 2635,
+        "Años": 4,
+        "Productividad (%)": 96,
+        "Satisfacción": 8,
+        "Horas Extras": 13
+      },
+      {
+        "Nombre": "Colaborador 15",
+        "Departamento": "Finanzas",
+        "Cargo": "Gerente",
+        "Salario": 4939,
+        "Años": 3,
+        "Productividad (%)": 76,
+        "Satisfacción": 7,
+        "Horas Extras": 15
+      },
+      {
+        "Nombre": "Colaborador 16",
+        "Departamento": "Marketing",
+        "Cargo": "Gerente",
+        "Salario": 5529,
+        "Años": 10,
+        "Productividad (%)": 87,
+        "Satisfacción": 10,
+        "Horas Extras": 25
+      },
+      {
+        "Nombre": "Colaborador 17",
+        "Departamento": "RRHH",
+        "Cargo": "Especialista",
+        "Salario": 3543,
+        "Años": 8,
+        "Productividad (%)": 65,
+        "Satisfacción": 6,
+        "Horas Extras": 7
+      },
+      {
+        "Nombre": "Colaborador 18",
+        "Departamento": "Operaciones",
+        "Cargo": "Coordinador",
+        "Salario": 2611,
+        "Años": 11,
+        "Productividad (%)": 87,
+        "Satisfacción": 10,
+        "Horas Extras": 4
+      },
+      {
+        "Nombre": "Colaborador 19",
+        "Departamento": "Finanzas",
+        "Cargo": "Gerente",
+        "Salario": 4958,
+        "Años": 9,
+        "Productividad (%)": 76,
+        "Satisfacción": 10,
+        "Horas Extras": 0
+      },
+      {
+        "Nombre": "Colaborador 20",
+        "Departamento": "Operaciones",
+        "Cargo": "Gerente",
+        "Salario": 5537,
+        "Años": 5,
+        "Productividad (%)": 81,
+        "Satisfacción": 6,
+        "Horas Extras": 18
+      },
+      {
+        "Nombre": "Colaborador 21",
+        "Departamento": "RRHH",
+        "Cargo": "Gerente",
+        "Salario": 4006,
+        "Años": 12,
+        "Productividad (%)": 76,
+        "Satisfacción": 10,
+        "Horas Extras": 11
+      },
+      {
+        "Nombre": "Colaborador 22",
+        "Departamento": "Ventas",
+        "Cargo": "Asesor",
+        "Salario": 2105,
+        "Años": 14,
+        "Productividad (%)": 100,
+        "Satisfacción": 10,
+        "Horas Extras": 38
+      },
+      {
+        "Nombre": "Colaborador 23",
+        "Departamento": "RRHH",
+        "Cargo": "Gerente",
+        "Salario": 5561,
+        "Años": 3,
+        "Productividad (%)": 94,
+        "Satisfacción": 10,
+        "Horas Extras": 0
+      },
+      {
+        "Nombre": "Colaborador 24",
+        "Departamento": "Tecnología",
+        "Cargo": "Ingeniero",
+        "Salario": 1819,
+        "Años": 2,
+        "Productividad (%)": 83,
+        "Satisfacción": 8,
+        "Horas Extras": 15
+      },
+      {
+        "Nombre": "Colaborador 25",
+        "Departamento": "RRHH",
+        "Cargo": "Coordinador",
+        "Salario": 2769,
+        "Años": 2,
+        "Productividad (%)": 65,
+        "Satisfacción": 9,
+        "Horas Extras": 4
+      },
+      {
+        "Nombre": "Colaborador 26",
+        "Departamento": "RRHH",
+        "Cargo": "Especialista",
+        "Salario": 3851,
+        "Años": 8,
+        "Productividad (%)": 95,
+        "Satisfacción": 7,
+        "Horas Extras": 16
+      },
+      {
+        "Nombre": "Colaborador 27",
+        "Departamento": "Marketing",
+        "Cargo": "Gerente",
+        "Salario": 5975,
+        "Años": 4,
+        "Productividad (%)": 94,
+        "Satisfacción": 7,
+        "Horas Extras": 19
+      },
+      {
+        "Nombre": "Colaborador 28",
+        "Departamento": "Operaciones",
+        "Cargo": "Gerente",
+        "Salario": 4764,
+        "Años": 8,
+        "Productividad (%)": 93,
+        "Satisfacción": 9,
+        "Horas Extras": 7
+      },
+      {
+        "Nombre": "Colaborador 29",
+        "Departamento": "RRHH",
+        "Cargo": "Especialista",
+        "Salario": 3192,
+        "Años": 1,
+        "Productividad (%)": 97,
+        "Satisfacción": 10,
+        "Horas Extras": 14
+      },
+      {
+        "Nombre": "Colaborador 30",
+        "Departamento": "RRHH",
+        "Cargo": "Especialista",
+        "Salario": 2645,
+        "Años": 12,
+        "Productividad (%)": 100,
+        "Satisfacción": 6,
+        "Horas Extras": 14
+      },
+      {
+        "Nombre": "Colaborador 31",
+        "Departamento": "Ventas",
+        "Cargo": "Gerente",
+        "Salario": 4145,
+        "Años": 9,
+        "Productividad (%)": 75,
+        "Satisfacción": 8,
+        "Horas Extras": 31
+      },
+      {
+        "Nombre": "Colaborador 32",
+        "Departamento": "Marketing",
+        "Cargo": "Especialista",
+        "Salario": 3981,
+        "Años": 15,
+        "Productividad (%)": 96,
+        "Satisfacción": 10,
+        "Horas Extras": 30
+      },
+      {
+        "Nombre": "Colaborador 33",
+        "Departamento": "Finanzas",
+        "Cargo": "Analista",
+        "Salario": 2889,
+        "Años": 2,
+        "Productividad (%)": 66,
+        "Satisfacción": 9,
+        "Horas Extras": 22
+      },
+      {
+        "Nombre": "Colaborador 34",
+        "Departamento": "Finanzas",
+        "Cargo": "Analista",
+        "Salario": 3993,
+        "Años": 1,
+        "Productividad (%)": 66,
+        "Satisfacción": 6,
+        "Horas Extras": 25
+      },
+      {
+        "Nombre": "Colaborador 35",
+        "Departamento": "Ventas",
+        "Cargo": "Ejecutivo",
+        "Salario": 2892,
+        "Años": 4,
+        "Productividad (%)": 94,
+        "Satisfacción": 9,
+        "Horas Extras": 8
+      },
+      {
+        "Nombre": "Colaborador 36",
+        "Departamento": "RRHH",
+        "Cargo": "Gerente",
+        "Salario": 4947,
+        "Años": 4,
+        "Productividad (%)": 64,
+        "Satisfacción": 9,
+        "Horas Extras": 35
+      },
+      {
+        "Nombre": "Colaborador 37",
+        "Departamento": "Ventas",
+        "Cargo": "Asesor",
+        "Salario": 2353,
+        "Años": 14,
+        "Productividad (%)": 60,
+        "Satisfacción": 6,
+        "Horas Extras": 15
+      },
+      {
+        "Nombre": "Colaborador 38",
+        "Departamento": "Finanzas",
+        "Cargo": "Analista",
+        "Salario": 3485,
+        "Años": 4,
+        "Productividad (%)": 85,
+        "Satisfacción": 6,
+        "Horas Extras": 10
+      },
+      {
+        "Nombre": "Colaborador 39",
+        "Departamento": "Ventas",
+        "Cargo": "Gerente",
+        "Salario": 4543,
+        "Años": 15,
+        "Productividad (%)": 89,
+        "Satisfacción": 8,
+        "Horas Extras": 27
+      },
+      {
+        "Nombre": "Colaborador 40",
+        "Departamento": "Operaciones",
+        "Cargo": "Gerente",
+        "Salario": 4996,
+        "Años": 3,
+        "Productividad (%)": 72,
+        "Satisfacción": 8,
+        "Horas Extras": 13
+      },
+      {
+        "Nombre": "Colaborador 41",
+        "Departamento": "Marketing",
+        "Cargo": "Community Manager",
+        "Salario": 2355,
+        "Años": 1,
+        "Productividad (%)": 80,
+        "Satisfacción": 6,
+        "Horas Extras": 3
+      },
+      {
+        "Nombre": "Colaborador 42",
+        "Departamento": "Finanzas",
+        "Cargo": "Gerente",
+        "Salario": 5882,
+        "Años": 14,
+        "Productividad (%)": 93,
+        "Satisfacción": 7,
+        "Horas Extras": 3
+      },
+      {
+        "Nombre": "Colaborador 43",
+        "Departamento": "Ventas",
+        "Cargo": "Ejecutivo",
+        "Salario": 2640,
+        "Años": 10,
+        "Productividad (%)": 64,
+        "Satisfacción": 7,
+        "Horas Extras": 25
+      },
+      {
+        "Nombre": "Colaborador 44",
+        "Departamento": "Marketing",
+        "Cargo": "Especialista",
+        "Salario": 3685,
+        "Años": 10,
+        "Productividad (%)": 62,
+        "Satisfacción": 10,
+        "Horas Extras": 5
+      },
+      {
+        "Nombre": "Colaborador 45",
+        "Departamento": "Operaciones",
+        "Cargo": "Gerente",
+        "Salario": 5157,
+        "Años": 9,
+        "Productividad (%)": 80,
+        "Satisfacción": 8,
+        "Horas Extras": 13
+      },
+      {
+        "Nombre": "Colaborador 46",
+        "Departamento": "RRHH",
+        "Cargo": "Gerente",
+        "Salario": 4810,
+        "Años": 3,
+        "Productividad (%)": 79,
+        "Satisfacción": 9,
+        "Horas Extras": 20
+      },
+      {
+        "Nombre": "Colaborador 47",
+        "Departamento": "Ventas",
+        "Cargo": "Gerente",
+        "Salario": 5272,
+        "Años": 10,
+        "Productividad (%)": 66,
+        "Satisfacción": 6,
+        "Horas Extras": 34
+      },
+      {
+        "Nombre": "Colaborador 48",
+        "Departamento": "Marketing",
+        "Cargo": "Gerente",
+        "Salario": 4271,
+        "Años": 15,
+        "Productividad (%)": 82,
+        "Satisfacción": 6,
+        "Horas Extras": 15
+      },
+      {
+        "Nombre": "Colaborador 49",
+        "Departamento": "Tecnología",
+        "Cargo": "Desarrollador",
+        "Salario": 2248,
+        "Años": 14,
+        "Productividad (%)": 94,
+        "Satisfacción": 8,
+        "Horas Extras": 39
+      },
+      {
+        "Nombre": "Colaborador 50",
+        "Departamento": "Ventas",
+        "Cargo": "Asesor",
+        "Salario": 2636,
+        "Años": 9,
+        "Productividad (%)": 79,
+        "Satisfacción": 6,
+        "Horas Extras": 8
+      }
+    ],
+    "Ventas": [
+      {
+        "Fecha": "31/01/2026",
+        "Ejecutivo": "Colaborador 42",
+        "Cliente": "Cuenta 01",
+        "Producto": "Consultoría",
+        "Cantidad": 18,
+        "Precio Unitario": 2408,
+        "Total": 43344,
+        "Comisión (%)": 10,
+        "Estado": "Cancelada"
+      },
+      {
+        "Fecha": "04/12/2025",
+        "Ejecutivo": "Colaborador 44",
+        "Cliente": "Cuenta 02",
+        "Producto": "Licencia",
+        "Cantidad": 32,
+        "Precio Unitario": 2157,
+        "Total": 69024,
+        "Comisión (%)": 5,
+        "Estado": "Completada"
+      },
+      {
+        "Fecha": "20/09/2025",
+        "Ejecutivo": "Colaborador 47",
+        "Cliente": "Cuenta 03",
+        "Producto": "Software",
+        "Cantidad": 1,
+        "Precio Unitario": 2832,
+        "Total": 2832,
+        "Comisión (%)": 10,
+        "Estado": "Cancelada"
+      },
+      {
+        "Fecha": "24/12/2025",
+        "Ejecutivo": "Colaborador 43",
+        "Cliente": "Cuenta 04",
+        "Producto": "Licencia",
+        "Cantidad": 46,
+        "Precio Unitario": 3603,
+        "Total": 165738,
+        "Comisión (%)": 5,
+        "Estado": "Completada"
+      },
+      {
+        "Fecha": "10/02/2026",
+        "Ejecutivo": "Colaborador 43",
+        "Cliente": "Cuenta 05",
+        "Producto": "Software",
+        "Cantidad": 24,
+        "Precio Unitario": 4871,
+        "Total": 116904,
+        "Comisión (%)": 10,
+        "Estado": "Pendiente"
+      },
+      {
+        "Fecha": "28/01/2026",
+        "Ejecutivo": "Colaborador 41",
+        "Cliente": "Cuenta 06",
+        "Producto": "Soporte",
+        "Cantidad": 3,
+        "Precio Unitario": 3031,
+        "Total": 9093,
+        "Comisión (%)": 10,
+        "Estado": "Cancelada"
+      },
+      {
+        "Fecha": "28/12/2025",
+        "Ejecutivo": "Colaborador 42",
+        "Cliente": "Cuenta 07",
+        "Producto": "Licencia",
+        "Cantidad": 27,
+        "Precio Unitario": 1366,
+        "Total": 36882,
+        "Comisión (%)": 10,
+        "Estado": "Completada"
+      },
+      {
+        "Fecha": "15/01/2026",
+        "Ejecutivo": "Colaborador 47",
+        "Cliente": "Cuenta 08",
+        "Producto": "Consultoría",
+        "Cantidad": 48,
+        "Precio Unitario": 2821,
+        "Total": 135408,
+        "Comisión (%)": 20,
+        "Estado": "Cancelada"
+      },
+      {
+        "Fecha": "28/12/2025",
+        "Ejecutivo": "Colaborador 45",
+        "Cliente": "Cuenta 09",
+        "Producto": "Software",
+        "Cantidad": 25,
+        "Precio Unitario": 417,
+        "Total": 10425,
+        "Comisión (%)": 20,
+        "Estado": "Completada"
+      },
+      {
+        "Fecha": "09/01/2026",
+        "Ejecutivo": "Colaborador 48",
+        "Cliente": "Cuenta 10",
+        "Producto": "Soporte",
+        "Cantidad": 15,
+        "Precio Unitario": 1926,
+        "Total": 28890,
+        "Comisión (%)": 5,
+        "Estado": "Cancelada"
+      },
+      {
+        "Fecha": "11/01/2026",
+        "Ejecutivo": "Colaborador 47",
+        "Cliente": "Cuenta 01",
+        "Producto": "Soporte",
+        "Cantidad": 5,
+        "Precio Unitario": 2386,
+        "Total": 11930,
+        "Comisión (%)": 15,
+        "Estado": "Cancelada"
+      },
+      {
+        "Fecha": "22/10/2025",
+        "Ejecutivo": "Colaborador 47",
+        "Cliente": "Cuenta 02",
+        "Producto": "Soporte",
+        "Cantidad": 2,
+        "Precio Unitario": 1044,
+        "Total": 2088,
+        "Comisión (%)": 15,
+        "Estado": "Completada"
+      },
+      {
+        "Fecha": "04/10/2025",
+        "Ejecutivo": "Colaborador 45",
+        "Cliente": "Cuenta 03",
+        "Producto": "Software",
+        "Cantidad": 39,
+        "Precio Unitario": 3659,
+        "Total": 142701,
+        "Comisión (%)": 15,
+        "Estado": "Cancelada"
+      },
+      {
+        "Fecha": "11/12/2025",
+        "Ejecutivo": "Colaborador 47",
+        "Cliente": "Cuenta 04",
+        "Producto": "Licencia",
+        "Cantidad": 8,
+        "Precio Unitario": 3255,
+        "Total": 26040,
+        "Comisión (%)": 10,
+        "Estado": "Pendiente"
+      },
+      {
+        "Fecha": "18/02/2026",
+        "Ejecutivo": "Colaborador 47",
+        "Cliente": "Cuenta 05",
+        "Producto": "Licencia",
+        "Cantidad": 35,
+        "Precio Unitario": 1714,
+        "Total": 59990,
+        "Comisión (%)": 15,
+        "Estado": "Pendiente"
+      },
+      {
+        "Fecha": "12/02/2026",
+        "Ejecutivo": "Colaborador 46",
+        "Cliente": "Cuenta 06",
+        "Producto": "Soporte",
+        "Cantidad": 43,
+        "Precio Unitario": 1120,
+        "Total": 48160,
+        "Comisión (%)": 15,
+        "Estado": "Cancelada"
+      },
+      {
+        "Fecha": "12/12/2025",
+        "Ejecutivo": "Colaborador 47",
+        "Cliente": "Cuenta 07",
+        "Producto": "Capacitación",
+        "Cantidad": 45,
+        "Precio Unitario": 2522,
+        "Total": 113490,
+        "Comisión (%)": 10,
+        "Estado": "Completada"
+      },
+      {
+        "Fecha": "14/11/2025",
+        "Ejecutivo": "Colaborador 47",
+        "Cliente": "Cuenta 08",
+        "Producto": "Licencia",
+        "Cantidad": 37,
+        "Precio Unitario": 2565,
+        "Total": 94905,
+        "Comisión (%)": 20,
+        "Estado": "Cancelada"
+      },
+      {
+        "Fecha": "01/03/2026",
+        "Ejecutivo": "Colaborador 45",
+        "Cliente": "Cuenta 09",
+        "Producto": "Consultoría",
+        "Cantidad": 28,
+        "Precio Unitario": 4851,
+        "Total": 135828,
+        "Comisión (%)": 15,
+        "Estado": "Pendiente"
+      },
+      {
+        "Fecha": "08/11/2025",
+        "Ejecutivo": "Colaborador 48",
+        "Cliente": "Cuenta 10",
+        "Producto": "Licencia",
+        "Cantidad": 31,
+        "Precio Unitario": 1490,
+        "Total": 46190,
+        "Comisión (%)": 5,
+        "Estado": "Pendiente"
+      },
+      {
+        "Fecha": "21/10/2025",
+        "Ejecutivo": "Colaborador 50",
+        "Cliente": "Cuenta 01",
+        "Producto": "Software",
+        "Cantidad": 49,
+        "Precio Unitario": 2024,
+        "Total": 99176,
+        "Comisión (%)": 15,
+        "Estado": "Completada"
+      },
+      {
+        "Fecha": "10/01/2026",
+        "Ejecutivo": "Colaborador 43",
+        "Cliente": "Cuenta 02",
+        "Producto": "Software",
+        "Cantidad": 16,
+        "Precio Unitario": 3992,
+        "Total": 63872,
+        "Comisión (%)": 5,
+        "Estado": "Pendiente"
+      },
+      {
+        "Fecha": "15/11/2025",
+        "Ejecutivo": "Colaborador 50",
+        "Cliente": "Cuenta 03",
+        "Producto": "Capacitación",
+        "Cantidad": 32,
+        "Precio Unitario": 3373,
+        "Total": 107936,
+        "Comisión (%)": 10,
+        "Estado": "Completada"
+      },
+      {
+        "Fecha": "15/09/2025",
+        "Ejecutivo": "Colaborador 41",
+        "Cliente": "Cuenta 04",
+        "Producto": "Capacitación",
+        "Cantidad": 15,
+        "Precio Unitario": 1540,
+        "Total": 23100,
+        "Comisión (%)": 20,
+        "Estado": "Completada"
+      },
+      {
+        "Fecha": "10/10/2025",
+        "Ejecutivo": "Colaborador 44",
+        "Cliente": "Cuenta 05",
+        "Producto": "Capacitación",
+        "Cantidad": 9,
+        "Precio Unitario": 3906,
+        "Total": 35154,
+        "Comisión (%)": 15,
+        "Estado": "Pendiente"
+      },
+      {
+        "Fecha": "26/09/2025",
+        "Ejecutivo": "Colaborador 49",
+        "Cliente": "Cuenta 06",
+        "Producto": "Licencia",
+        "Cantidad": 29,
+        "Precio Unitario": 1403,
+        "Total": 40687,
+        "Comisión (%)": 20,
+        "Estado": "Pendiente"
+      },
+      {
+        "Fecha": "25/12/2025",
+        "Ejecutivo": "Colaborador 44",
+        "Cliente": "Cuenta 07",
+        "Producto": "Licencia",
+        "Cantidad": 32,
+        "Precio Unitario": 2059,
+        "Total": 65888,
+        "Comisión (%)": 15,
+        "Estado": "Pendiente"
+      },
+      {
+        "Fecha": "10/02/2026",
+        "Ejecutivo": "Colaborador 45",
+        "Cliente": "Cuenta 08",
+        "Producto": "Soporte",
+        "Cantidad": 22,
+        "Precio Unitario": 2719,
+        "Total": 59818,
+        "Comisión (%)": 5,
+        "Estado": "Completada"
+      },
+      {
+        "Fecha": "22/01/2026",
+        "Ejecutivo": "Colaborador 44",
+        "Cliente": "Cuenta 09",
+        "Producto": "Consultoría",
+        "Cantidad": 46,
+        "Precio Unitario": 1852,
+        "Total": 85192,
+        "Comisión (%)": 5,
+        "Estado": "Pendiente"
+      },
+      {
+        "Fecha": "17/11/2025",
+        "Ejecutivo": "Colaborador 46",
+        "Cliente": "Cuenta 10",
+        "Producto": "Capacitación",
+        "Cantidad": 27,
+        "Precio Unitario": 610,
+        "Total": 16470,
+        "Comisión (%)": 10,
+        "Estado": "Pendiente"
+      },
+      {
+        "Fecha": "22/11/2025",
+        "Ejecutivo": "Colaborador 50",
+        "Cliente": "Cuenta 01",
+        "Producto": "Licencia",
+        "Cantidad": 25,
+        "Precio Unitario": 4007,
+        "Total": 100175,
+        "Comisión (%)": 5,
+        "Estado": "Pendiente"
+      },
+      {
+        "Fecha": "15/12/2025",
+        "Ejecutivo": "Colaborador 47",
+        "Cliente": "Cuenta 02",
+        "Producto": "Licencia",
+        "Cantidad": 48,
+        "Precio Unitario": 4573,
+        "Total": 219504,
+        "Comisión (%)": 10,
+        "Estado": "Pendiente"
+      },
+      {
+        "Fecha": "04/01/2026",
+        "Ejecutivo": "Colaborador 45",
+        "Cliente": "Cuenta 03",
+        "Producto": "Capacitación",
+        "Cantidad": 2,
+        "Precio Unitario": 3285,
+        "Total": 6570,
+        "Comisión (%)": 15,
+        "Estado": "Cancelada"
+      },
+      {
+        "Fecha": "09/09/2025",
+        "Ejecutivo": "Colaborador 47",
+        "Cliente": "Cuenta 04",
+        "Producto": "Capacitación",
+        "Cantidad": 9,
+        "Precio Unitario": 4475,
+        "Total": 40275,
+        "Comisión (%)": 5,
+        "Estado": "Pendiente"
+      },
+      {
+        "Fecha": "01/10/2025",
+        "Ejecutivo": "Colaborador 50",
+        "Cliente": "Cuenta 05",
+        "Producto": "Software",
+        "Cantidad": 42,
+        "Precio Unitario": 3611,
+        "Total": 151662,
+        "Comisión (%)": 10,
+        "Estado": "Pendiente"
+      },
+      {
+        "Fecha": "14/01/2026",
+        "Ejecutivo": "Colaborador 41",
+        "Cliente": "Cuenta 06",
+        "Producto": "Capacitación",
+        "Cantidad": 21,
+        "Precio Unitario": 1833,
+        "Total": 38493,
+        "Comisión (%)": 20,
+        "Estado": "Pendiente"
+      },
+      {
+        "Fecha": "05/12/2025",
+        "Ejecutivo": "Colaborador 47",
+        "Cliente": "Cuenta 07",
+        "Producto": "Capacitación",
+        "Cantidad": 17,
+        "Precio Unitario": 770,
+        "Total": 13090,
+        "Comisión (%)": 20,
+        "Estado": "Completada"
+      },
+      {
+        "Fecha": "14/10/2025",
+        "Ejecutivo": "Colaborador 41",
+        "Cliente": "Cuenta 08",
+        "Producto": "Consultoría",
+        "Cantidad": 42,
+        "Precio Unitario": 662,
+        "Total": 27804,
+        "Comisión (%)": 5,
+        "Estado": "Completada"
+      },
+      {
+        "Fecha": "28/12/2025",
+        "Ejecutivo": "Colaborador 44",
+        "Cliente": "Cuenta 09",
+        "Producto": "Licencia",
+        "Cantidad": 10,
+        "Precio Unitario": 2054,
+        "Total": 20540,
+        "Comisión (%)": 10,
+        "Estado": "Pendiente"
+      },
+      {
+        "Fecha": "11/09/2025",
+        "Ejecutivo": "Colaborador 42",
+        "Cliente": "Cuenta 10",
+        "Producto": "Consultoría",
+        "Cantidad": 30,
+        "Precio Unitario": 2199,
+        "Total": 65970,
+        "Comisión (%)": 15,
+        "Estado": "Completada"
+      },
+      {
+        "Fecha": "27/09/2025",
+        "Ejecutivo": "Colaborador 50",
+        "Cliente": "Cuenta 01",
+        "Producto": "Consultoría",
+        "Cantidad": 20,
+        "Precio Unitario": 985,
+        "Total": 19700,
+        "Comisión (%)": 5,
+        "Estado": "Pendiente"
+      },
+      {
+        "Fecha": "05/10/2025",
+        "Ejecutivo": "Colaborador 47",
+        "Cliente": "Cuenta 02",
+        "Producto": "Consultoría",
+        "Cantidad": 5,
+        "Precio Unitario": 4950,
+        "Total": 24750,
+        "Comisión (%)": 10,
+        "Estado": "Completada"
+      },
+      {
+        "Fecha": "04/09/2025",
+        "Ejecutivo": "Colaborador 45",
+        "Cliente": "Cuenta 03",
+        "Producto": "Software",
+        "Cantidad": 37,
+        "Precio Unitario": 436,
+        "Total": 16132,
+        "Comisión (%)": 15,
+        "Estado": "Cancelada"
+      },
+      {
+        "Fecha": "12/11/2025",
+        "Ejecutivo": "Colaborador 46",
+        "Cliente": "Cuenta 04",
+        "Producto": "Licencia",
+        "Cantidad": 42,
+        "Precio Unitario": 2895,
+        "Total": 121590,
+        "Comisión (%)": 5,
+        "Estado": "Pendiente"
+      },
+      {
+        "Fecha": "27/10/2025",
+        "Ejecutivo": "Colaborador 42",
+        "Cliente": "Cuenta 05",
+        "Producto": "Soporte",
+        "Cantidad": 41,
+        "Precio Unitario": 3866,
+        "Total": 158506,
+        "Comisión (%)": 10,
+        "Estado": "Pendiente"
+      },
+      {
+        "Fecha": "15/01/2026",
+        "Ejecutivo": "Colaborador 49",
+        "Cliente": "Cuenta 06",
+        "Producto": "Licencia",
+        "Cantidad": 35,
+        "Precio Unitario": 4060,
+        "Total": 142100,
+        "Comisión (%)": 20,
+        "Estado": "Pendiente"
+      },
+      {
+        "Fecha": "01/10/2025",
+        "Ejecutivo": "Colaborador 45",
+        "Cliente": "Cuenta 07",
+        "Producto": "Consultoría",
+        "Cantidad": 6,
+        "Precio Unitario": 2384,
+        "Total": 14304,
+        "Comisión (%)": 20,
+        "Estado": "Completada"
+      },
+      {
+        "Fecha": "03/11/2025",
+        "Ejecutivo": "Colaborador 50",
+        "Cliente": "Cuenta 08",
+        "Producto": "Capacitación",
+        "Cantidad": 22,
+        "Precio Unitario": 335,
+        "Total": 7370,
+        "Comisión (%)": 20,
+        "Estado": "Pendiente"
+      },
+      {
+        "Fecha": "14/01/2026",
+        "Ejecutivo": "Colaborador 48",
+        "Cliente": "Cuenta 09",
+        "Producto": "Soporte",
+        "Cantidad": 17,
+        "Precio Unitario": 2888,
+        "Total": 49096,
+        "Comisión (%)": 15,
+        "Estado": "Cancelada"
+      },
+      {
+        "Fecha": "03/09/2025",
+        "Ejecutivo": "Colaborador 45",
+        "Cliente": "Cuenta 10",
+        "Producto": "Software",
+        "Cantidad": 34,
+        "Precio Unitario": 1665,
+        "Total": 56610,
+        "Comisión (%)": 5,
+        "Estado": "Completada"
+      },
+      {
+        "Fecha": "17/11/2025",
+        "Ejecutivo": "Colaborador 48",
+        "Cliente": "Cuenta 01",
+        "Producto": "Consultoría",
+        "Cantidad": 45,
+        "Precio Unitario": 4000,
+        "Total": 180000,
+        "Comisión (%)": 20,
+        "Estado": "Pendiente"
+      },
+      {
+        "Fecha": "25/02/2026",
+        "Ejecutivo": "Colaborador 42",
+        "Cliente": "Cuenta 02",
+        "Producto": "Consultoría",
+        "Cantidad": 26,
+        "Precio Unitario": 2093,
+        "Total": 54418,
+        "Comisión (%)": 15,
+        "Estado": "Cancelada"
+      },
+      {
+        "Fecha": "04/10/2025",
+        "Ejecutivo": "Colaborador 46",
+        "Cliente": "Cuenta 03",
+        "Producto": "Licencia",
+        "Cantidad": 34,
+        "Precio Unitario": 2916,
+        "Total": 99144,
+        "Comisión (%)": 20,
+        "Estado": "Cancelada"
+      },
+      {
+        "Fecha": "12/10/2025",
+        "Ejecutivo": "Colaborador 46",
+        "Cliente": "Cuenta 04",
+        "Producto": "Capacitación",
+        "Cantidad": 18,
+        "Precio Unitario": 2611,
+        "Total": 46998,
+        "Comisión (%)": 15,
+        "Estado": "Completada"
+      },
+      {
+        "Fecha": "30/01/2026",
+        "Ejecutivo": "Colaborador 44",
+        "Cliente": "Cuenta 05",
+        "Producto": "Software",
+        "Cantidad": 48,
+        "Precio Unitario": 4489,
+        "Total": 215472,
+        "Comisión (%)": 10,
+        "Estado": "Completada"
+      },
+      {
+        "Fecha": "05/01/2026",
+        "Ejecutivo": "Colaborador 48",
+        "Cliente": "Cuenta 06",
+        "Producto": "Licencia",
+        "Cantidad": 49,
+        "Precio Unitario": 4397,
+        "Total": 215453,
+        "Comisión (%)": 15,
+        "Estado": "Completada"
+      },
+      {
+        "Fecha": "11/01/2026",
+        "Ejecutivo": "Colaborador 45",
+        "Cliente": "Cuenta 07",
+        "Producto": "Soporte",
+        "Cantidad": 12,
+        "Precio Unitario": 2576,
+        "Total": 30912,
+        "Comisión (%)": 5,
+        "Estado": "Cancelada"
+      },
+      {
+        "Fecha": "16/10/2025",
+        "Ejecutivo": "Colaborador 43",
+        "Cliente": "Cuenta 08",
+        "Producto": "Software",
+        "Cantidad": 4,
+        "Precio Unitario": 4633,
+        "Total": 18532,
+        "Comisión (%)": 15,
+        "Estado": "Cancelada"
+      },
+      {
+        "Fecha": "28/01/2026",
+        "Ejecutivo": "Colaborador 48",
+        "Cliente": "Cuenta 09",
+        "Producto": "Software",
+        "Cantidad": 37,
+        "Precio Unitario": 2429,
+        "Total": 89873,
+        "Comisión (%)": 20,
+        "Estado": "Pendiente"
+      },
+      {
+        "Fecha": "09/11/2025",
+        "Ejecutivo": "Colaborador 46",
+        "Cliente": "Cuenta 10",
+        "Producto": "Software",
+        "Cantidad": 17,
+        "Precio Unitario": 4013,
+        "Total": 68221,
+        "Comisión (%)": 5,
+        "Estado": "Completada"
+      },
+      {
+        "Fecha": "19/11/2025",
+        "Ejecutivo": "Colaborador 48",
+        "Cliente": "Cuenta 01",
+        "Producto": "Licencia",
+        "Cantidad": 41,
+        "Precio Unitario": 539,
+        "Total": 22099,
+        "Comisión (%)": 10,
+        "Estado": "Completada"
+      },
+      {
+        "Fecha": "08/10/2025",
+        "Ejecutivo": "Colaborador 45",
+        "Cliente": "Cuenta 02",
+        "Producto": "Consultoría",
+        "Cantidad": 8,
+        "Precio Unitario": 4671,
+        "Total": 37368,
+        "Comisión (%)": 20,
+        "Estado": "Cancelada"
+      },
+      {
+        "Fecha": "30/09/2025",
+        "Ejecutivo": "Colaborador 50",
+        "Cliente": "Cuenta 03",
+        "Producto": "Licencia",
+        "Cantidad": 25,
+        "Precio Unitario": 3790,
+        "Total": 94750,
+        "Comisión (%)": 20,
+        "Estado": "Pendiente"
+      },
+      {
+        "Fecha": "02/10/2025",
+        "Ejecutivo": "Colaborador 47",
+        "Cliente": "Cuenta 04",
+        "Producto": "Licencia",
+        "Cantidad": 40,
+        "Precio Unitario": 593,
+        "Total": 23720,
+        "Comisión (%)": 5,
+        "Estado": "Completada"
+      },
+      {
+        "Fecha": "22/09/2025",
+        "Ejecutivo": "Colaborador 44",
+        "Cliente": "Cuenta 05",
+        "Producto": "Software",
+        "Cantidad": 11,
+        "Precio Unitario": 2064,
+        "Total": 22704,
+        "Comisión (%)": 10,
+        "Estado": "Cancelada"
+      },
+      {
+        "Fecha": "10/02/2026",
+        "Ejecutivo": "Colaborador 43",
+        "Cliente": "Cuenta 06",
+        "Producto": "Capacitación",
+        "Cantidad": 29,
+        "Precio Unitario": 4964,
+        "Total": 143956,
+        "Comisión (%)": 20,
+        "Estado": "Pendiente"
+      },
+      {
+        "Fecha": "21/02/2026",
+        "Ejecutivo": "Colaborador 44",
+        "Cliente": "Cuenta 07",
+        "Producto": "Soporte",
+        "Cantidad": 45,
+        "Precio Unitario": 3819,
+        "Total": 171855,
+        "Comisión (%)": 5,
+        "Estado": "Cancelada"
+      },
+      {
+        "Fecha": "01/01/2026",
+        "Ejecutivo": "Colaborador 45",
+        "Cliente": "Cuenta 08",
+        "Producto": "Consultoría",
+        "Cantidad": 28,
+        "Precio Unitario": 1040,
+        "Total": 29120,
+        "Comisión (%)": 10,
+        "Estado": "Cancelada"
+      },
+      {
+        "Fecha": "22/01/2026",
+        "Ejecutivo": "Colaborador 45",
+        "Cliente": "Cuenta 09",
+        "Producto": "Software",
+        "Cantidad": 4,
+        "Precio Unitario": 1459,
+        "Total": 5836,
+        "Comisión (%)": 15,
+        "Estado": "Cancelada"
+      },
+      {
+        "Fecha": "07/10/2025",
+        "Ejecutivo": "Colaborador 45",
+        "Cliente": "Cuenta 10",
+        "Producto": "Software",
+        "Cantidad": 30,
+        "Precio Unitario": 2591,
+        "Total": 77730,
+        "Comisión (%)": 20,
+        "Estado": "Pendiente"
+      },
+      {
+        "Fecha": "24/10/2025",
+        "Ejecutivo": "Colaborador 49",
+        "Cliente": "Cuenta 01",
+        "Producto": "Capacitación",
+        "Cantidad": 6,
+        "Precio Unitario": 4999,
+        "Total": 29994,
+        "Comisión (%)": 5,
+        "Estado": "Pendiente"
+      },
+      {
+        "Fecha": "09/12/2025",
+        "Ejecutivo": "Colaborador 50",
+        "Cliente": "Cuenta 02",
+        "Producto": "Software",
+        "Cantidad": 6,
+        "Precio Unitario": 1975,
+        "Total": 11850,
+        "Comisión (%)": 5,
+        "Estado": "Cancelada"
+      },
+      {
+        "Fecha": "23/12/2025",
+        "Ejecutivo": "Colaborador 50",
+        "Cliente": "Cuenta 03",
+        "Producto": "Consultoría",
+        "Cantidad": 31,
+        "Precio Unitario": 4351,
+        "Total": 134881,
+        "Comisión (%)": 20,
+        "Estado": "Pendiente"
+      },
+      {
+        "Fecha": "14/01/2026",
+        "Ejecutivo": "Colaborador 50",
+        "Cliente": "Cuenta 04",
+        "Producto": "Capacitación",
+        "Cantidad": 6,
+        "Precio Unitario": 3950,
+        "Total": 23700,
+        "Comisión (%)": 15,
+        "Estado": "Pendiente"
+      },
+      {
+        "Fecha": "06/12/2025",
+        "Ejecutivo": "Colaborador 46",
+        "Cliente": "Cuenta 05",
+        "Producto": "Consultoría",
+        "Cantidad": 22,
+        "Precio Unitario": 3472,
+        "Total": 76384,
+        "Comisión (%)": 20,
+        "Estado": "Pendiente"
+      },
+      {
+        "Fecha": "13/09/2025",
+        "Ejecutivo": "Colaborador 47",
+        "Cliente": "Cuenta 06",
+        "Producto": "Software",
+        "Cantidad": 30,
+        "Precio Unitario": 821,
+        "Total": 24630,
+        "Comisión (%)": 15,
+        "Estado": "Pendiente"
+      },
+      {
+        "Fecha": "09/12/2025",
+        "Ejecutivo": "Colaborador 42",
+        "Cliente": "Cuenta 07",
+        "Producto": "Licencia",
+        "Cantidad": 1,
+        "Precio Unitario": 4544,
+        "Total": 4544,
+        "Comisión (%)": 20,
+        "Estado": "Pendiente"
+      },
+      {
+        "Fecha": "16/02/2026",
+        "Ejecutivo": "Colaborador 44",
+        "Cliente": "Cuenta 08",
+        "Producto": "Soporte",
+        "Cantidad": 40,
+        "Precio Unitario": 4183,
+        "Total": 167320,
+        "Comisión (%)": 20,
+        "Estado": "Completada"
+      },
+      {
+        "Fecha": "08/01/2026",
+        "Ejecutivo": "Colaborador 45",
+        "Cliente": "Cuenta 09",
+        "Producto": "Consultoría",
+        "Cantidad": 19,
+        "Precio Unitario": 3689,
+        "Total": 70091,
+        "Comisión (%)": 20,
+        "Estado": "Completada"
+      },
+      {
+        "Fecha": "22/02/2026",
+        "Ejecutivo": "Colaborador 50",
+        "Cliente": "Cuenta 10",
+        "Producto": "Consultoría",
+        "Cantidad": 20,
+        "Precio Unitario": 4612,
+        "Total": 92240,
+        "Comisión (%)": 5,
+        "Estado": "Cancelada"
+      },
+      {
+        "Fecha": "17/11/2025",
+        "Ejecutivo": "Colaborador 42",
+        "Cliente": "Cuenta 01",
+        "Producto": "Software",
+        "Cantidad": 30,
+        "Precio Unitario": 1062,
+        "Total": 31860,
+        "Comisión (%)": 10,
+        "Estado": "Pendiente"
+      },
+      {
+        "Fecha": "17/12/2025",
+        "Ejecutivo": "Colaborador 49",
+        "Cliente": "Cuenta 02",
+        "Producto": "Capacitación",
+        "Cantidad": 31,
+        "Precio Unitario": 3968,
+        "Total": 123008,
+        "Comisión (%)": 10,
+        "Estado": "Pendiente"
+      },
+      {
+        "Fecha": "11/10/2025",
+        "Ejecutivo": "Colaborador 43",
+        "Cliente": "Cuenta 03",
+        "Producto": "Consultoría",
+        "Cantidad": 39,
+        "Precio Unitario": 4263,
+        "Total": 166257,
+        "Comisión (%)": 10,
+        "Estado": "Completada"
+      },
+      {
+        "Fecha": "21/12/2025",
+        "Ejecutivo": "Colaborador 47",
+        "Cliente": "Cuenta 04",
+        "Producto": "Licencia",
+        "Cantidad": 18,
+        "Precio Unitario": 121,
+        "Total": 2178,
+        "Comisión (%)": 15,
+        "Estado": "Cancelada"
+      },
+      {
+        "Fecha": "15/12/2025",
+        "Ejecutivo": "Colaborador 50",
+        "Cliente": "Cuenta 05",
+        "Producto": "Capacitación",
+        "Cantidad": 10,
+        "Precio Unitario": 3758,
+        "Total": 37580,
+        "Comisión (%)": 20,
+        "Estado": "Pendiente"
+      },
+      {
+        "Fecha": "06/12/2025",
+        "Ejecutivo": "Colaborador 49",
+        "Cliente": "Cuenta 06",
+        "Producto": "Capacitación",
+        "Cantidad": 30,
+        "Precio Unitario": 2736,
+        "Total": 82080,
+        "Comisión (%)": 10,
+        "Estado": "Cancelada"
+      },
+      {
+        "Fecha": "30/12/2025",
+        "Ejecutivo": "Colaborador 50",
+        "Cliente": "Cuenta 07",
+        "Producto": "Consultoría",
+        "Cantidad": 50,
+        "Precio Unitario": 3465,
+        "Total": 173250,
+        "Comisión (%)": 5,
+        "Estado": "Pendiente"
+      },
+      {
+        "Fecha": "31/10/2025",
+        "Ejecutivo": "Colaborador 47",
+        "Cliente": "Cuenta 08",
+        "Producto": "Consultoría",
+        "Cantidad": 32,
+        "Precio Unitario": 403,
+        "Total": 12896,
+        "Comisión (%)": 10,
+        "Estado": "Cancelada"
+      },
+      {
+        "Fecha": "01/10/2025",
+        "Ejecutivo": "Colaborador 46",
+        "Cliente": "Cuenta 09",
+        "Producto": "Capacitación",
+        "Cantidad": 7,
+        "Precio Unitario": 4408,
+        "Total": 30856,
+        "Comisión (%)": 20,
+        "Estado": "Completada"
+      },
+      {
+        "Fecha": "24/01/2026",
+        "Ejecutivo": "Colaborador 47",
+        "Cliente": "Cuenta 10",
+        "Producto": "Software",
+        "Cantidad": 31,
+        "Precio Unitario": 2271,
+        "Total": 70401,
+        "Comisión (%)": 15,
+        "Estado": "Cancelada"
+      },
+      {
+        "Fecha": "05/09/2025",
+        "Ejecutivo": "Colaborador 47",
+        "Cliente": "Cuenta 01",
+        "Producto": "Soporte",
+        "Cantidad": 44,
+        "Precio Unitario": 4471,
+        "Total": 196724,
+        "Comisión (%)": 20,
+        "Estado": "Pendiente"
+      },
+      {
+        "Fecha": "22/09/2025",
+        "Ejecutivo": "Colaborador 48",
+        "Cliente": "Cuenta 02",
+        "Producto": "Software",
+        "Cantidad": 40,
+        "Precio Unitario": 660,
+        "Total": 26400,
+        "Comisión (%)": 10,
+        "Estado": "Cancelada"
+      },
+      {
+        "Fecha": "07/09/2025",
+        "Ejecutivo": "Colaborador 45",
+        "Cliente": "Cuenta 03",
+        "Producto": "Software",
+        "Cantidad": 28,
+        "Precio Unitario": 906,
+        "Total": 25368,
+        "Comisión (%)": 5,
+        "Estado": "Pendiente"
+      },
+      {
+        "Fecha": "18/01/2026",
+        "Ejecutivo": "Colaborador 45",
+        "Cliente": "Cuenta 04",
+        "Producto": "Software",
+        "Cantidad": 21,
+        "Precio Unitario": 559,
+        "Total": 11739,
+        "Comisión (%)": 15,
+        "Estado": "Pendiente"
+      },
+      {
+        "Fecha": "26/11/2025",
+        "Ejecutivo": "Colaborador 47",
+        "Cliente": "Cuenta 05",
+        "Producto": "Consultoría",
+        "Cantidad": 34,
+        "Precio Unitario": 3475,
+        "Total": 118150,
+        "Comisión (%)": 10,
+        "Estado": "Completada"
+      },
+      {
+        "Fecha": "16/01/2026",
+        "Ejecutivo": "Colaborador 42",
+        "Cliente": "Cuenta 06",
+        "Producto": "Capacitación",
+        "Cantidad": 40,
+        "Precio Unitario": 2072,
+        "Total": 82880,
+        "Comisión (%)": 20,
+        "Estado": "Cancelada"
+      },
+      {
+        "Fecha": "24/01/2026",
+        "Ejecutivo": "Colaborador 44",
+        "Cliente": "Cuenta 07",
+        "Producto": "Soporte",
+        "Cantidad": 30,
+        "Precio Unitario": 2191,
+        "Total": 65730,
+        "Comisión (%)": 5,
+        "Estado": "Pendiente"
+      },
+      {
+        "Fecha": "18/12/2025",
+        "Ejecutivo": "Colaborador 49",
+        "Cliente": "Cuenta 08",
+        "Producto": "Software",
+        "Cantidad": 29,
+        "Precio Unitario": 2930,
+        "Total": 84970,
+        "Comisión (%)": 15,
+        "Estado": "Cancelada"
+      },
+      {
+        "Fecha": "13/11/2025",
+        "Ejecutivo": "Colaborador 45",
+        "Cliente": "Cuenta 09",
+        "Producto": "Soporte",
+        "Cantidad": 13,
+        "Precio Unitario": 3251,
+        "Total": 42263,
+        "Comisión (%)": 20,
+        "Estado": "Completada"
+      },
+      {
+        "Fecha": "31/12/2025",
+        "Ejecutivo": "Colaborador 47",
+        "Cliente": "Cuenta 10",
+        "Producto": "Soporte",
+        "Cantidad": 37,
+        "Precio Unitario": 2523,
+        "Total": 93351,
+        "Comisión (%)": 15,
+        "Estado": "Completada"
+      },
+      {
+        "Fecha": "14/09/2025",
+        "Ejecutivo": "Colaborador 47",
+        "Cliente": "Cuenta 01",
+        "Producto": "Software",
+        "Cantidad": 37,
+        "Precio Unitario": 501,
+        "Total": 18537,
+        "Comisión (%)": 20,
+        "Estado": "Pendiente"
+      },
+      {
+        "Fecha": "02/01/2026",
+        "Ejecutivo": "Colaborador 50",
+        "Cliente": "Cuenta 02",
+        "Producto": "Consultoría",
+        "Cantidad": 41,
+        "Precio Unitario": 1657,
+        "Total": 67937,
+        "Comisión (%)": 15,
+        "Estado": "Cancelada"
+      },
+      {
+        "Fecha": "14/09/2025",
+        "Ejecutivo": "Colaborador 43",
+        "Cliente": "Cuenta 03",
+        "Producto": "Software",
+        "Cantidad": 20,
+        "Precio Unitario": 3711,
+        "Total": 74220,
+        "Comisión (%)": 5,
+        "Estado": "Cancelada"
+      },
+      {
+        "Fecha": "28/11/2025",
+        "Ejecutivo": "Colaborador 43",
+        "Cliente": "Cuenta 04",
+        "Producto": "Soporte",
+        "Cantidad": 21,
+        "Precio Unitario": 3503,
+        "Total": 73563,
+        "Comisión (%)": 10,
+        "Estado": "Completada"
+      },
+      {
+        "Fecha": "27/01/2026",
+        "Ejecutivo": "Colaborador 49",
+        "Cliente": "Cuenta 05",
+        "Producto": "Licencia",
+        "Cantidad": 33,
+        "Precio Unitario": 2332,
+        "Total": 76956,
+        "Comisión (%)": 10,
+        "Estado": "Pendiente"
+      },
+      {
+        "Fecha": "29/10/2025",
+        "Ejecutivo": "Colaborador 45",
+        "Cliente": "Cuenta 06",
+        "Producto": "Software",
+        "Cantidad": 30,
+        "Precio Unitario": 716,
+        "Total": 21480,
+        "Comisión (%)": 10,
+        "Estado": "Completada"
+      },
+      {
+        "Fecha": "09/09/2025",
+        "Ejecutivo": "Colaborador 47",
+        "Cliente": "Cuenta 07",
+        "Producto": "Soporte",
+        "Cantidad": 6,
+        "Precio Unitario": 3332,
+        "Total": 19992,
+        "Comisión (%)": 5,
+        "Estado": "Pendiente"
+      },
+      {
+        "Fecha": "15/10/2025",
+        "Ejecutivo": "Colaborador 42",
+        "Cliente": "Cuenta 08",
+        "Producto": "Soporte",
+        "Cantidad": 44,
+        "Precio Unitario": 2247,
+        "Total": 98868,
+        "Comisión (%)": 20,
+        "Estado": "Cancelada"
+      },
+      {
+        "Fecha": "26/11/2025",
+        "Ejecutivo": "Colaborador 42",
+        "Cliente": "Cuenta 09",
+        "Producto": "Capacitación",
+        "Cantidad": 2,
+        "Precio Unitario": 4699,
+        "Total": 9398,
+        "Comisión (%)": 15,
+        "Estado": "Cancelada"
+      },
+      {
+        "Fecha": "04/01/2026",
+        "Ejecutivo": "Colaborador 42",
+        "Cliente": "Cuenta 10",
+        "Producto": "Soporte",
+        "Cantidad": 42,
+        "Precio Unitario": 3444,
+        "Total": 144648,
+        "Comisión (%)": 5,
+        "Estado": "Completada"
+      },
+      {
+        "Fecha": "18/02/2026",
+        "Ejecutivo": "Colaborador 41",
+        "Cliente": "Cuenta 01",
+        "Producto": "Capacitación",
+        "Cantidad": 8,
+        "Precio Unitario": 896,
+        "Total": 7168,
+        "Comisión (%)": 10,
+        "Estado": "Cancelada"
+      },
+      {
+        "Fecha": "26/01/2026",
+        "Ejecutivo": "Colaborador 47",
+        "Cliente": "Cuenta 02",
+        "Producto": "Soporte",
+        "Cantidad": 43,
+        "Precio Unitario": 4525,
+        "Total": 194575,
+        "Comisión (%)": 20,
+        "Estado": "Cancelada"
+      },
+      {
+        "Fecha": "21/01/2026",
+        "Ejecutivo": "Colaborador 47",
+        "Cliente": "Cuenta 03",
+        "Producto": "Capacitación",
+        "Cantidad": 40,
+        "Precio Unitario": 3443,
+        "Total": 137720,
+        "Comisión (%)": 15,
+        "Estado": "Completada"
+      },
+      {
+        "Fecha": "06/09/2025",
+        "Ejecutivo": "Colaborador 46",
+        "Cliente": "Cuenta 04",
+        "Producto": "Capacitación",
+        "Cantidad": 29,
+        "Precio Unitario": 2034,
+        "Total": 58986,
+        "Comisión (%)": 15,
+        "Estado": "Completada"
+      },
+      {
+        "Fecha": "07/09/2025",
+        "Ejecutivo": "Colaborador 46",
+        "Cliente": "Cuenta 05",
+        "Producto": "Soporte",
+        "Cantidad": 4,
+        "Precio Unitario": 3361,
+        "Total": 13444,
+        "Comisión (%)": 15,
+        "Estado": "Completada"
+      },
+      {
+        "Fecha": "29/01/2026",
+        "Ejecutivo": "Colaborador 48",
+        "Cliente": "Cuenta 06",
+        "Producto": "Consultoría",
+        "Cantidad": 42,
+        "Precio Unitario": 4991,
+        "Total": 209622,
+        "Comisión (%)": 5,
+        "Estado": "Completada"
+      },
+      {
+        "Fecha": "06/12/2025",
+        "Ejecutivo": "Colaborador 44",
+        "Cliente": "Cuenta 07",
+        "Producto": "Licencia",
+        "Cantidad": 14,
+        "Precio Unitario": 662,
+        "Total": 9268,
+        "Comisión (%)": 10,
+        "Estado": "Cancelada"
+      },
+      {
+        "Fecha": "05/01/2026",
+        "Ejecutivo": "Colaborador 44",
+        "Cliente": "Cuenta 08",
+        "Producto": "Consultoría",
+        "Cantidad": 39,
+        "Precio Unitario": 123,
+        "Total": 4797,
+        "Comisión (%)": 15,
+        "Estado": "Completada"
+      },
+      {
+        "Fecha": "27/01/2026",
+        "Ejecutivo": "Colaborador 49",
+        "Cliente": "Cuenta 09",
+        "Producto": "Consultoría",
+        "Cantidad": 8,
+        "Precio Unitario": 311,
+        "Total": 2488,
+        "Comisión (%)": 10,
+        "Estado": "Completada"
+      },
+      {
+        "Fecha": "30/11/2025",
+        "Ejecutivo": "Colaborador 44",
+        "Cliente": "Cuenta 10",
+        "Producto": "Soporte",
+        "Cantidad": 2,
+        "Precio Unitario": 1527,
+        "Total": 3054,
+        "Comisión (%)": 15,
+        "Estado": "Completada"
+      },
+      {
+        "Fecha": "28/01/2026",
+        "Ejecutivo": "Colaborador 47",
+        "Cliente": "Cuenta 01",
+        "Producto": "Software",
+        "Cantidad": 48,
+        "Precio Unitario": 620,
+        "Total": 29760,
+        "Comisión (%)": 20,
+        "Estado": "Pendiente"
+      },
+      {
+        "Fecha": "29/11/2025",
+        "Ejecutivo": "Colaborador 49",
+        "Cliente": "Cuenta 02",
+        "Producto": "Software",
+        "Cantidad": 29,
+        "Precio Unitario": 4227,
+        "Total": 122583,
+        "Comisión (%)": 10,
+        "Estado": "Cancelada"
+      },
+      {
+        "Fecha": "18/02/2026",
+        "Ejecutivo": "Colaborador 49",
+        "Cliente": "Cuenta 03",
+        "Producto": "Capacitación",
+        "Cantidad": 42,
+        "Precio Unitario": 355,
+        "Total": 14910,
+        "Comisión (%)": 5,
+        "Estado": "Pendiente"
+      },
+      {
+        "Fecha": "19/11/2025",
+        "Ejecutivo": "Colaborador 47",
+        "Cliente": "Cuenta 04",
+        "Producto": "Capacitación",
+        "Cantidad": 46,
+        "Precio Unitario": 3733,
+        "Total": 171718,
+        "Comisión (%)": 5,
+        "Estado": "Completada"
+      },
+      {
+        "Fecha": "09/12/2025",
+        "Ejecutivo": "Colaborador 50",
+        "Cliente": "Cuenta 05",
+        "Producto": "Software",
+        "Cantidad": 9,
+        "Precio Unitario": 2352,
+        "Total": 21168,
+        "Comisión (%)": 15,
+        "Estado": "Pendiente"
+      },
+      {
+        "Fecha": "30/09/2025",
+        "Ejecutivo": "Colaborador 49",
+        "Cliente": "Cuenta 06",
+        "Producto": "Capacitación",
+        "Cantidad": 33,
+        "Precio Unitario": 3624,
+        "Total": 119592,
+        "Comisión (%)": 5,
+        "Estado": "Cancelada"
+      },
+      {
+        "Fecha": "31/01/2026",
+        "Ejecutivo": "Colaborador 49",
+        "Cliente": "Cuenta 07",
+        "Producto": "Capacitación",
+        "Cantidad": 29,
+        "Precio Unitario": 1971,
+        "Total": 57159,
+        "Comisión (%)": 20,
+        "Estado": "Pendiente"
+      },
+      {
+        "Fecha": "05/11/2025",
+        "Ejecutivo": "Colaborador 47",
+        "Cliente": "Cuenta 08",
+        "Producto": "Software",
+        "Cantidad": 21,
+        "Precio Unitario": 3596,
+        "Total": 75516,
+        "Comisión (%)": 15,
+        "Estado": "Cancelada"
+      },
+      {
+        "Fecha": "26/12/2025",
+        "Ejecutivo": "Colaborador 46",
+        "Cliente": "Cuenta 09",
+        "Producto": "Capacitación",
+        "Cantidad": 5,
+        "Precio Unitario": 847,
+        "Total": 4235,
+        "Comisión (%)": 5,
+        "Estado": "Completada"
+      },
+      {
+        "Fecha": "11/11/2025",
+        "Ejecutivo": "Colaborador 42",
+        "Cliente": "Cuenta 10",
+        "Producto": "Consultoría",
+        "Cantidad": 36,
+        "Precio Unitario": 591,
+        "Total": 21276,
+        "Comisión (%)": 15,
+        "Estado": "Cancelada"
+      },
+      {
+        "Fecha": "29/01/2026",
+        "Ejecutivo": "Colaborador 47",
+        "Cliente": "Cuenta 01",
+        "Producto": "Capacitación",
+        "Cantidad": 47,
+        "Precio Unitario": 521,
+        "Total": 24487,
+        "Comisión (%)": 15,
+        "Estado": "Cancelada"
+      },
+      {
+        "Fecha": "12/12/2025",
+        "Ejecutivo": "Colaborador 46",
+        "Cliente": "Cuenta 02",
+        "Producto": "Licencia",
+        "Cantidad": 33,
+        "Precio Unitario": 1842,
+        "Total": 60786,
+        "Comisión (%)": 10,
+        "Estado": "Cancelada"
+      },
+      {
+        "Fecha": "29/10/2025",
+        "Ejecutivo": "Colaborador 44",
+        "Cliente": "Cuenta 03",
+        "Producto": "Soporte",
+        "Cantidad": 36,
+        "Precio Unitario": 3111,
+        "Total": 111996,
+        "Comisión (%)": 5,
+        "Estado": "Pendiente"
+      },
+      {
+        "Fecha": "06/10/2025",
+        "Ejecutivo": "Colaborador 44",
+        "Cliente": "Cuenta 04",
+        "Producto": "Licencia",
+        "Cantidad": 50,
+        "Precio Unitario": 4660,
+        "Total": 233000,
+        "Comisión (%)": 5,
+        "Estado": "Cancelada"
+      },
+      {
+        "Fecha": "14/09/2025",
+        "Ejecutivo": "Colaborador 45",
+        "Cliente": "Cuenta 05",
+        "Producto": "Consultoría",
+        "Cantidad": 18,
+        "Precio Unitario": 2631,
+        "Total": 47358,
+        "Comisión (%)": 15,
+        "Estado": "Pendiente"
+      },
+      {
+        "Fecha": "28/02/2026",
+        "Ejecutivo": "Colaborador 43",
+        "Cliente": "Cuenta 06",
+        "Producto": "Licencia",
+        "Cantidad": 43,
+        "Precio Unitario": 3383,
+        "Total": 145469,
+        "Comisión (%)": 5,
+        "Estado": "Completada"
+      },
+      {
+        "Fecha": "20/09/2025",
+        "Ejecutivo": "Colaborador 41",
+        "Cliente": "Cuenta 07",
+        "Producto": "Licencia",
+        "Cantidad": 14,
+        "Precio Unitario": 3181,
+        "Total": 44534,
+        "Comisión (%)": 20,
+        "Estado": "Pendiente"
+      },
+      {
+        "Fecha": "04/12/2025",
+        "Ejecutivo": "Colaborador 43",
+        "Cliente": "Cuenta 08",
+        "Producto": "Soporte",
+        "Cantidad": 47,
+        "Precio Unitario": 2757,
+        "Total": 129579,
+        "Comisión (%)": 5,
+        "Estado": "Completada"
+      },
+      {
+        "Fecha": "21/01/2026",
+        "Ejecutivo": "Colaborador 43",
+        "Cliente": "Cuenta 09",
+        "Producto": "Software",
+        "Cantidad": 44,
+        "Precio Unitario": 768,
+        "Total": 33792,
+        "Comisión (%)": 15,
+        "Estado": "Pendiente"
+      },
+      {
+        "Fecha": "13/09/2025",
+        "Ejecutivo": "Colaborador 47",
+        "Cliente": "Cuenta 10",
+        "Producto": "Licencia",
+        "Cantidad": 29,
+        "Precio Unitario": 3492,
+        "Total": 101268,
+        "Comisión (%)": 15,
+        "Estado": "Completada"
+      },
+      {
+        "Fecha": "21/10/2025",
+        "Ejecutivo": "Colaborador 42",
+        "Cliente": "Cuenta 01",
+        "Producto": "Capacitación",
+        "Cantidad": 8,
+        "Precio Unitario": 2420,
+        "Total": 19360,
+        "Comisión (%)": 20,
+        "Estado": "Cancelada"
+      },
+      {
+        "Fecha": "12/09/2025",
+        "Ejecutivo": "Colaborador 45",
+        "Cliente": "Cuenta 02",
+        "Producto": "Consultoría",
+        "Cantidad": 26,
+        "Precio Unitario": 548,
+        "Total": 14248,
+        "Comisión (%)": 5,
+        "Estado": "Completada"
+      },
+      {
+        "Fecha": "14/12/2025",
+        "Ejecutivo": "Colaborador 44",
+        "Cliente": "Cuenta 03",
+        "Producto": "Soporte",
+        "Cantidad": 19,
+        "Precio Unitario": 2787,
+        "Total": 52953,
+        "Comisión (%)": 5,
+        "Estado": "Completada"
+      },
+      {
+        "Fecha": "25/10/2025",
+        "Ejecutivo": "Colaborador 47",
+        "Cliente": "Cuenta 04",
+        "Producto": "Consultoría",
+        "Cantidad": 25,
+        "Precio Unitario": 4462,
+        "Total": 111550,
+        "Comisión (%)": 10,
+        "Estado": "Cancelada"
+      },
+      {
+        "Fecha": "09/10/2025",
+        "Ejecutivo": "Colaborador 46",
+        "Cliente": "Cuenta 05",
+        "Producto": "Capacitación",
+        "Cantidad": 48,
+        "Precio Unitario": 446,
+        "Total": 21408,
+        "Comisión (%)": 20,
+        "Estado": "Completada"
+      },
+      {
+        "Fecha": "04/11/2025",
+        "Ejecutivo": "Colaborador 42",
+        "Cliente": "Cuenta 06",
+        "Producto": "Licencia",
+        "Cantidad": 28,
+        "Precio Unitario": 4797,
+        "Total": 134316,
+        "Comisión (%)": 20,
+        "Estado": "Cancelada"
+      },
+      {
+        "Fecha": "19/09/2025",
+        "Ejecutivo": "Colaborador 47",
+        "Cliente": "Cuenta 07",
+        "Producto": "Software",
+        "Cantidad": 26,
+        "Precio Unitario": 270,
+        "Total": 7020,
+        "Comisión (%)": 15,
+        "Estado": "Completada"
+      },
+      {
+        "Fecha": "24/09/2025",
+        "Ejecutivo": "Colaborador 48",
+        "Cliente": "Cuenta 08",
+        "Producto": "Software",
+        "Cantidad": 28,
+        "Precio Unitario": 967,
+        "Total": 27076,
+        "Comisión (%)": 10,
+        "Estado": "Pendiente"
+      },
+      {
+        "Fecha": "02/10/2025",
+        "Ejecutivo": "Colaborador 47",
+        "Cliente": "Cuenta 09",
+        "Producto": "Software",
+        "Cantidad": 26,
+        "Precio Unitario": 2641,
+        "Total": 68666,
+        "Comisión (%)": 15,
+        "Estado": "Completada"
+      },
+      {
+        "Fecha": "06/12/2025",
+        "Ejecutivo": "Colaborador 43",
+        "Cliente": "Cuenta 10",
+        "Producto": "Licencia",
+        "Cantidad": 41,
+        "Precio Unitario": 1034,
+        "Total": 42394,
+        "Comisión (%)": 10,
+        "Estado": "Pendiente"
+      }
+    ],
+    "Clientes": [
+      {
+        "Sector": "Salud",
+        "Valor Anual": 144201,
+        "Satisfacción": 7,
+        "Activo": "Sí"
+      },
+      {
+        "Sector": "Educación",
+        "Valor Anual": 49506,
+        "Satisfacción": 7,
+        "Activo": "No"
+      },
+      {
+        "Sector": "Finanzas",
+        "Valor Anual": 343079,
+        "Satisfacción": 10,
+        "Activo": "No"
+      },
+      {
+        "Sector": "Manufactura",
+        "Valor Anual": 255849,
+        "Satisfacción": 9,
+        "Activo": "No"
+      },
+      {
+        "Sector": "Salud",
+        "Valor Anual": 172743,
+        "Satisfacción": 9,
+        "Activo": "No"
+      },
+      {
+        "Sector": "Tecnología",
+        "Valor Anual": 347990,
+        "Satisfacción": 6,
+        "Activo": "No"
+      },
+      {
+        "Sector": "Finanzas",
+        "Valor Anual": 108691,
+        "Satisfacción": 8,
+        "Activo": "No"
+      },
+      {
+        "Sector": "Educación",
+        "Valor Anual": 435180,
+        "Satisfacción": 8,
+        "Activo": "Sí"
+      },
+      {
+        "Sector": "Educación",
+        "Valor Anual": 239511,
+        "Satisfacción": 9,
+        "Activo": "Sí"
+      },
+      {
+        "Sector": "Salud",
+        "Valor Anual": 416042,
+        "Satisfacción": 8,
+        "Activo": "Sí"
+      },
+      {
+        "Sector": "Manufactura",
+        "Valor Anual": 302533,
+        "Satisfacción": 9,
+        "Activo": "No"
+      },
+      {
+        "Sector": "Salud",
+        "Valor Anual": 357923,
+        "Satisfacción": 7,
+        "Activo": "No"
+      },
+      {
+        "Sector": "Salud",
+        "Valor Anual": 54417,
+        "Satisfacción": 8,
+        "Activo": "No"
+      },
+      {
+        "Sector": "Manufactura",
+        "Valor Anual": 444613,
+        "Satisfacción": 10,
+        "Activo": "Sí"
+      },
+      {
+        "Sector": "Manufactura",
+        "Valor Anual": 200105,
+        "Satisfacción": 8,
+        "Activo": "Sí"
+      },
+      {
+        "Sector": "Retail",
+        "Valor Anual": 128773,
+        "Satisfacción": 7,
+        "Activo": "Sí"
+      },
+      {
+        "Sector": "Tecnología",
+        "Valor Anual": 292995,
+        "Satisfacción": 10,
+        "Activo": "Sí"
+      },
+      {
+        "Sector": "Manufactura",
+        "Valor Anual": 323129,
+        "Satisfacción": 9,
+        "Activo": "Sí"
+      },
+      {
+        "Sector": "Retail",
+        "Valor Anual": 434171,
+        "Satisfacción": 7,
+        "Activo": "No"
+      },
+      {
+        "Sector": "Tecnología",
+        "Valor Anual": 134534,
+        "Satisfacción": 9,
+        "Activo": "No"
+      },
+      {
+        "Sector": "Manufactura",
+        "Valor Anual": 172250,
+        "Satisfacción": 9,
+        "Activo": "Sí"
+      },
+      {
+        "Sector": "Salud",
+        "Valor Anual": 417961,
+        "Satisfacción": 9,
+        "Activo": "No"
+      },
+      {
+        "Sector": "Retail",
+        "Valor Anual": 141073,
+        "Satisfacción": 6,
+        "Activo": "No"
+      },
+      {
+        "Sector": "Salud",
+        "Valor Anual": 75367,
+        "Satisfacción": 8,
+        "Activo": "Sí"
+      },
+      {
+        "Sector": "Retail",
+        "Valor Anual": 445707,
+        "Satisfacción": 9,
+        "Activo": "Sí"
+      },
+      {
+        "Sector": "Retail",
+        "Valor Anual": 37921,
+        "Satisfacción": 9,
+        "Activo": "No"
+      },
+      {
+        "Sector": "Retail",
+        "Valor Anual": 24778,
+        "Satisfacción": 8,
+        "Activo": "Sí"
+      },
+      {
+        "Sector": "Manufactura",
+        "Valor Anual": 160407,
+        "Satisfacción": 9,
+        "Activo": "Sí"
+      },
+      {
+        "Sector": "Manufactura",
+        "Valor Anual": 484930,
+        "Satisfacción": 6,
+        "Activo": "Sí"
+      },
+      {
+        "Sector": "Salud",
+        "Valor Anual": 391280,
+        "Satisfacción": 10,
+        "Activo": "No"
+      },
+      {
+        "Sector": "Tecnología",
+        "Valor Anual": 35034,
+        "Satisfacción": 7,
+        "Activo": "No"
+      },
+      {
+        "Sector": "Manufactura",
+        "Valor Anual": 484557,
+        "Satisfacción": 9,
+        "Activo": "Sí"
+      },
+      {
+        "Sector": "Manufactura",
+        "Valor Anual": 85275,
+        "Satisfacción": 8,
+        "Activo": "No"
+      },
+      {
+        "Sector": "Tecnología",
+        "Valor Anual": 108206,
+        "Satisfacción": 6,
+        "Activo": "No"
+      },
+      {
+        "Sector": "Tecnología",
+        "Valor Anual": 276140,
+        "Satisfacción": 10,
+        "Activo": "Sí"
+      },
+      {
+        "Sector": "Finanzas",
+        "Valor Anual": 205717,
+        "Satisfacción": 8,
+        "Activo": "Sí"
+      },
+      {
+        "Sector": "Salud",
+        "Valor Anual": 354511,
+        "Satisfacción": 6,
+        "Activo": "No"
+      },
+      {
+        "Sector": "Retail",
+        "Valor Anual": 436512,
+        "Satisfacción": 7,
+        "Activo": "No"
+      },
+      {
+        "Sector": "Manufactura",
+        "Valor Anual": 80701,
+        "Satisfacción": 6,
+        "Activo": "No"
+      },
+      {
+        "Sector": "Tecnología",
+        "Valor Anual": 114579,
+        "Satisfacción": 6,
+        "Activo": "No"
+      },
+      {
+        "Sector": "Salud",
+        "Valor Anual": 142809,
+        "Satisfacción": 6,
+        "Activo": "Sí"
+      },
+      {
+        "Sector": "Salud",
+        "Valor Anual": 353792,
+        "Satisfacción": 8,
+        "Activo": "No"
+      },
+      {
+        "Sector": "Tecnología",
+        "Valor Anual": 240548,
+        "Satisfacción": 9,
+        "Activo": "No"
+      },
+      {
+        "Sector": "Retail",
+        "Valor Anual": 494604,
+        "Satisfacción": 10,
+        "Activo": "No"
+      },
+      {
+        "Sector": "Tecnología",
+        "Valor Anual": 441143,
+        "Satisfacción": 7,
+        "Activo": "No"
+      },
+      {
+        "Sector": "Salud",
+        "Valor Anual": 165000,
+        "Satisfacción": 8,
+        "Activo": "No"
+      },
+      {
+        "Sector": "Educación",
+        "Valor Anual": 194311,
+        "Satisfacción": 9,
+        "Activo": "Sí"
+      },
+      {
+        "Sector": "Manufactura",
+        "Valor Anual": 345266,
+        "Satisfacción": 6,
+        "Activo": "Sí"
+      },
+      {
+        "Sector": "Manufactura",
+        "Valor Anual": 403162,
+        "Satisfacción": 7,
+        "Activo": "Sí"
+      },
+      {
+        "Sector": "Retail",
+        "Valor Anual": 133729,
+        "Satisfacción": 8,
+        "Activo": "No"
+      },
+      {
+        "Sector": "Finanzas",
+        "Valor Anual": 245889,
+        "Satisfacción": 8,
+        "Activo": "No"
+      },
+      {
+        "Sector": "Finanzas",
+        "Valor Anual": 202387,
+        "Satisfacción": 9,
+        "Activo": "No"
+      },
+      {
+        "Sector": "Manufactura",
+        "Valor Anual": 395705,
+        "Satisfacción": 7,
+        "Activo": "No"
+      },
+      {
+        "Sector": "Educación",
+        "Valor Anual": 416304,
+        "Satisfacción": 8,
+        "Activo": "No"
+      },
+      {
+        "Sector": "Retail",
+        "Valor Anual": 74297,
+        "Satisfacción": 7,
+        "Activo": "Sí"
+      },
+      {
+        "Sector": "Finanzas",
+        "Valor Anual": 434942,
+        "Satisfacción": 8,
+        "Activo": "No"
+      },
+      {
+        "Sector": "Manufactura",
+        "Valor Anual": 477314,
+        "Satisfacción": 8,
+        "Activo": "Sí"
+      },
+      {
+        "Sector": "Manufactura",
+        "Valor Anual": 73628,
+        "Satisfacción": 7,
+        "Activo": "Sí"
+      },
+      {
+        "Sector": "Retail",
+        "Valor Anual": 310038,
+        "Satisfacción": 8,
+        "Activo": "No"
+      },
+      {
+        "Sector": "Educación",
+        "Valor Anual": 172157,
+        "Satisfacción": 9,
+        "Activo": "No"
+      },
+      {
+        "Sector": "Educación",
+        "Valor Anual": 311413,
+        "Satisfacción": 6,
+        "Activo": "Sí"
+      },
+      {
+        "Sector": "Salud",
+        "Valor Anual": 281245,
+        "Satisfacción": 8,
+        "Activo": "Sí"
+      },
+      {
+        "Sector": "Educación",
+        "Valor Anual": 273645,
+        "Satisfacción": 6,
+        "Activo": "Sí"
+      },
+      {
+        "Sector": "Educación",
+        "Valor Anual": 179167,
+        "Satisfacción": 7,
+        "Activo": "No"
+      },
+      {
+        "Sector": "Educación",
+        "Valor Anual": 342952,
+        "Satisfacción": 10,
+        "Activo": "No"
+      },
+      {
+        "Sector": "Retail",
+        "Valor Anual": 273493,
+        "Satisfacción": 7,
+        "Activo": "Sí"
+      },
+      {
+        "Sector": "Retail",
+        "Valor Anual": 462870,
+        "Satisfacción": 6,
+        "Activo": "Sí"
+      },
+      {
+        "Sector": "Tecnología",
+        "Valor Anual": 309964,
+        "Satisfacción": 9,
+        "Activo": "Sí"
+      },
+      {
+        "Sector": "Finanzas",
+        "Valor Anual": 138386,
+        "Satisfacción": 9,
+        "Activo": "No"
+      },
+      {
+        "Sector": "Finanzas",
+        "Valor Anual": 240479,
+        "Satisfacción": 9,
+        "Activo": "No"
+      },
+      {
+        "Sector": "Finanzas",
+        "Valor Anual": 173883,
+        "Satisfacción": 8,
+        "Activo": "No"
+      },
+      {
+        "Sector": "Finanzas",
+        "Valor Anual": 304466,
+        "Satisfacción": 6,
+        "Activo": "No"
+      },
+      {
+        "Sector": "Retail",
+        "Valor Anual": 139980,
+        "Satisfacción": 7,
+        "Activo": "Sí"
+      },
+      {
+        "Sector": "Tecnología",
+        "Valor Anual": 140165,
+        "Satisfacción": 7,
+        "Activo": "No"
+      },
+      {
+        "Sector": "Educación",
+        "Valor Anual": 271234,
+        "Satisfacción": 10,
+        "Activo": "No"
+      },
+      {
+        "Sector": "Finanzas",
+        "Valor Anual": 216172,
+        "Satisfacción": 10,
+        "Activo": "No"
+      },
+      {
+        "Sector": "Retail",
+        "Valor Anual": 36497,
+        "Satisfacción": 8,
+        "Activo": "No"
+      },
+      {
+        "Sector": "Educación",
+        "Valor Anual": 454162,
+        "Satisfacción": 6,
+        "Activo": "No"
+      },
+      {
+        "Sector": "Retail",
+        "Valor Anual": 221421,
+        "Satisfacción": 8,
+        "Activo": "Sí"
+      },
+      {
+        "Sector": "Finanzas",
+        "Valor Anual": 200066,
+        "Satisfacción": 10,
+        "Activo": "No"
+      },
+      {
+        "Sector": "Tecnología",
+        "Valor Anual": 298283,
+        "Satisfacción": 8,
+        "Activo": "Sí"
+      },
+      {
+        "Sector": "Retail",
+        "Valor Anual": 187778,
+        "Satisfacción": 10,
+        "Activo": "No"
+      },
+      {
+        "Sector": "Retail",
+        "Valor Anual": 272184,
+        "Satisfacción": 6,
+        "Activo": "Sí"
+      },
+      {
+        "Sector": "Tecnología",
+        "Valor Anual": 258378,
+        "Satisfacción": 10,
+        "Activo": "No"
+      },
+      {
+        "Sector": "Retail",
+        "Valor Anual": 331424,
+        "Satisfacción": 8,
+        "Activo": "Sí"
+      },
+      {
+        "Sector": "Finanzas",
+        "Valor Anual": 444262,
+        "Satisfacción": 10,
+        "Activo": "No"
+      },
+      {
+        "Sector": "Manufactura",
+        "Valor Anual": 183664,
+        "Satisfacción": 6,
+        "Activo": "No"
+      },
+      {
+        "Sector": "Educación",
+        "Valor Anual": 23970,
+        "Satisfacción": 10,
+        "Activo": "No"
+      },
+      {
+        "Sector": "Salud",
+        "Valor Anual": 261893,
+        "Satisfacción": 7,
+        "Activo": "No"
+      },
+      {
+        "Sector": "Retail",
+        "Valor Anual": 377274,
+        "Satisfacción": 6,
+        "Activo": "Sí"
+      },
+      {
+        "Sector": "Tecnología",
+        "Valor Anual": 226510,
+        "Satisfacción": 7,
+        "Activo": "No"
+      },
+      {
+        "Sector": "Educación",
+        "Valor Anual": 380029,
+        "Satisfacción": 7,
+        "Activo": "Sí"
+      },
+      {
+        "Sector": "Educación",
+        "Valor Anual": 207564,
+        "Satisfacción": 8,
+        "Activo": "Sí"
+      },
+      {
+        "Sector": "Finanzas",
+        "Valor Anual": 364349,
+        "Satisfacción": 8,
+        "Activo": "No"
+      },
+      {
+        "Sector": "Retail",
+        "Valor Anual": 127895,
+        "Satisfacción": 8,
+        "Activo": "No"
+      },
+      {
+        "Sector": "Manufactura",
+        "Valor Anual": 176220,
+        "Satisfacción": 9,
+        "Activo": "No"
+      },
+      {
+        "Sector": "Educación",
+        "Valor Anual": 364744,
+        "Satisfacción": 10,
+        "Activo": "No"
+      },
+      {
+        "Sector": "Finanzas",
+        "Valor Anual": 32054,
+        "Satisfacción": 8,
+        "Activo": "Sí"
+      },
+      {
+        "Sector": "Salud",
+        "Valor Anual": 261175,
+        "Satisfacción": 7,
+        "Activo": "Sí"
+      },
+      {
+        "Sector": "Educación",
+        "Valor Anual": 81970,
+        "Satisfacción": 6,
+        "Activo": "Sí"
+      }
+    ],
+    "Proyectos": [
+      {
+        "Nombre": "Proyecto 1",
+        "Departamento": "RRHH",
+        "Presupuesto": 401185,
+        "Gasto Real": 454794,
+        "Fecha Inicio": "03/01/2026",
+        "Fecha Fin": "11/08/2026",
+        "% Avance": 29,
+        "Estado": "En Progreso"
+      },
+      {
+        "Nombre": "Proyecto 2",
+        "Departamento": "Ventas",
+        "Presupuesto": 223168,
+        "Gasto Real": 223647,
+        "Fecha Inicio": "04/02/2026",
+        "Fecha Fin": "22/08/2026",
+        "% Avance": 98,
+        "Estado": "Completado"
+      },
+      {
+        "Nombre": "Proyecto 3",
+        "Departamento": "Ventas",
+        "Presupuesto": 132806,
+        "Gasto Real": 104230,
+        "Fecha Inicio": "31/10/2025",
+        "Fecha Fin": "01/07/2026",
+        "% Avance": 83,
+        "Estado": "Completado"
+      },
+      {
+        "Nombre": "Proyecto 4",
+        "Departamento": "Tecnología",
+        "Presupuesto": 199639,
+        "Gasto Real": 190081,
+        "Fecha Inicio": "07/02/2026",
+        "Fecha Fin": "14/08/2026",
+        "% Avance": 73,
+        "Estado": "Completado"
+      },
+      {
+        "Nombre": "Proyecto 5",
+        "Departamento": "Marketing",
+        "Presupuesto": 429121,
+        "Gasto Real": 469987,
+        "Fecha Inicio": "20/02/2026",
+        "Fecha Fin": "14/04/2026",
+        "% Avance": 53,
+        "Estado": "Completado"
+      },
+      {
+        "Nombre": "Proyecto 6",
+        "Departamento": "Ventas",
+        "Presupuesto": 258139,
+        "Gasto Real": 271451,
+        "Fecha Inicio": "13/01/2026",
+        "Fecha Fin": "14/05/2026",
+        "% Avance": 4,
+        "Estado": "En Progreso"
+      },
+      {
+        "Nombre": "Proyecto 7",
+        "Departamento": "Tecnología",
+        "Presupuesto": 366031,
+        "Gasto Real": 210508,
+        "Fecha Inicio": "06/12/2025",
+        "Fecha Fin": "12/05/2026",
+        "% Avance": 58,
+        "Estado": "Cancelado"
+      },
+      {
+        "Nombre": "Proyecto 8",
+        "Departamento": "RRHH",
+        "Presupuesto": 314352,
+        "Gasto Real": 260162,
+        "Fecha Inicio": "11/01/2026",
+        "Fecha Fin": "29/03/2026",
+        "% Avance": 42,
+        "Estado": "Completado"
+      },
+      {
+        "Nombre": "Proyecto 9",
+        "Departamento": "Operaciones",
+        "Presupuesto": 389888,
+        "Gasto Real": 265157,
+        "Fecha Inicio": "13/01/2026",
+        "Fecha Fin": "04/03/2026",
+        "% Avance": 94,
+        "Estado": "Pausado"
+      },
+      {
+        "Nombre": "Proyecto 10",
+        "Departamento": "Tecnología",
+        "Presupuesto": 403580,
+        "Gasto Real": 415726,
+        "Fecha Inicio": "16/01/2026",
+        "Fecha Fin": "04/08/2026",
+        "% Avance": 81,
+        "Estado": "Cancelado"
+      },
+      {
+        "Nombre": "Proyecto 11",
+        "Departamento": "Finanzas",
+        "Presupuesto": 221928,
+        "Gasto Real": 124438,
+        "Fecha Inicio": "11/09/2025",
+        "Fecha Fin": "25/03/2026",
+        "% Avance": 23,
+        "Estado": "Completado"
+      },
+      {
+        "Nombre": "Proyecto 12",
+        "Departamento": "Finanzas",
+        "Presupuesto": 180048,
+        "Gasto Real": 90884,
+        "Fecha Inicio": "23/11/2025",
+        "Fecha Fin": "30/04/2026",
+        "% Avance": 57,
+        "Estado": "Pausado"
+      },
+      {
+        "Nombre": "Proyecto 13",
+        "Departamento": "Tecnología",
+        "Presupuesto": 355377,
+        "Gasto Real": 357515,
+        "Fecha Inicio": "27/02/2026",
+        "Fecha Fin": "06/05/2026",
+        "% Avance": 83,
+        "Estado": "Pausado"
+      },
+      {
+        "Nombre": "Proyecto 14",
+        "Departamento": "Operaciones",
+        "Presupuesto": 82571,
+        "Gasto Real": 79883,
+        "Fecha Inicio": "02/11/2025",
+        "Fecha Fin": "18/05/2026",
+        "% Avance": 20,
+        "Estado": "Cancelado"
+      },
+      {
+        "Nombre": "Proyecto 15",
+        "Departamento": "Operaciones",
+        "Presupuesto": 418866,
+        "Gasto Real": 435155,
+        "Fecha Inicio": "06/09/2025",
+        "Fecha Fin": "31/03/2026",
+        "% Avance": 81,
+        "Estado": "Pausado"
+      },
+      {
+        "Nombre": "Proyecto 16",
+        "Departamento": "Tecnología",
+        "Presupuesto": 165788,
+        "Gasto Real": 108324,
+        "Fecha Inicio": "26/01/2026",
+        "Fecha Fin": "01/07/2026",
+        "% Avance": 19,
+        "Estado": "Cancelado"
+      },
+      {
+        "Nombre": "Proyecto 17",
+        "Departamento": "Operaciones",
+        "Presupuesto": 245887,
+        "Gasto Real": 194519,
+        "Fecha Inicio": "12/10/2025",
+        "Fecha Fin": "29/06/2026",
+        "% Avance": 96,
+        "Estado": "Completado"
+      },
+      {
+        "Nombre": "Proyecto 18",
+        "Departamento": "RRHH",
+        "Presupuesto": 445700,
+        "Gasto Real": 408738,
+        "Fecha Inicio": "09/02/2026",
+        "Fecha Fin": "13/07/2026",
+        "% Avance": 57,
+        "Estado": "Pausado"
+      },
+      {
+        "Nombre": "Proyecto 19",
+        "Departamento": "Ventas",
+        "Presupuesto": 345786,
+        "Gasto Real": 200053,
+        "Fecha Inicio": "12/10/2025",
+        "Fecha Fin": "08/07/2026",
+        "% Avance": 25,
+        "Estado": "Completado"
+      },
+      {
+        "Nombre": "Proyecto 20",
+        "Departamento": "RRHH",
+        "Presupuesto": 497996,
+        "Gasto Real": 430387,
+        "Fecha Inicio": "31/01/2026",
+        "Fecha Fin": "22/08/2026",
+        "% Avance": 26,
+        "Estado": "Cancelado"
+      },
+      {
+        "Nombre": "Proyecto 21",
+        "Departamento": "Ventas",
+        "Presupuesto": 317583,
+        "Gasto Real": 257825,
+        "Fecha Inicio": "15/02/2026",
+        "Fecha Fin": "25/06/2026",
+        "% Avance": 16,
+        "Estado": "Cancelado"
+      },
+      {
+        "Nombre": "Proyecto 22",
+        "Departamento": "Finanzas",
+        "Presupuesto": 80270,
+        "Gasto Real": 71533,
+        "Fecha Inicio": "10/09/2025",
+        "Fecha Fin": "18/05/2026",
+        "% Avance": 92,
+        "Estado": "En Progreso"
+      },
+      {
+        "Nombre": "Proyecto 23",
+        "Departamento": "Finanzas",
+        "Presupuesto": 478056,
+        "Gasto Real": 240037,
+        "Fecha Inicio": "05/01/2026",
+        "Fecha Fin": "27/07/2026",
+        "% Avance": 9,
+        "Estado": "En Progreso"
+      },
+      {
+        "Nombre": "Proyecto 24",
+        "Departamento": "Finanzas",
+        "Presupuesto": 417203,
+        "Gasto Real": 227222,
+        "Fecha Inicio": "14/02/2026",
+        "Fecha Fin": "18/03/2026",
+        "% Avance": 60,
+        "Estado": "En Progreso"
+      },
+      {
+        "Nombre": "Proyecto 25",
+        "Departamento": "Tecnología",
+        "Presupuesto": 144362,
+        "Gasto Real": 149888,
+        "Fecha Inicio": "18/09/2025",
+        "Fecha Fin": "13/08/2026",
+        "% Avance": 53,
+        "Estado": "Pausado"
+      },
+      {
+        "Nombre": "Proyecto 26",
+        "Departamento": "Finanzas",
+        "Presupuesto": 247916,
+        "Gasto Real": 189147,
+        "Fecha Inicio": "08/09/2025",
+        "Fecha Fin": "17/08/2026",
+        "% Avance": 69,
+        "Estado": "Completado"
+      },
+      {
+        "Nombre": "Proyecto 27",
+        "Departamento": "Operaciones",
+        "Presupuesto": 232331,
+        "Gasto Real": 135459,
+        "Fecha Inicio": "15/10/2025",
+        "Fecha Fin": "09/06/2026",
+        "% Avance": 67,
+        "Estado": "Completado"
+      },
+      {
+        "Nombre": "Proyecto 28",
+        "Departamento": "Operaciones",
+        "Presupuesto": 487686,
+        "Gasto Real": 245028,
+        "Fecha Inicio": "24/02/2026",
+        "Fecha Fin": "16/05/2026",
+        "% Avance": 59,
+        "Estado": "Cancelado"
+      },
+      {
+        "Nombre": "Proyecto 29",
+        "Departamento": "Marketing",
+        "Presupuesto": 481677,
+        "Gasto Real": 318275,
+        "Fecha Inicio": "04/11/2025",
+        "Fecha Fin": "28/05/2026",
+        "% Avance": 19,
+        "Estado": "Pausado"
+      },
+      {
+        "Nombre": "Proyecto 30",
+        "Departamento": "RRHH",
+        "Presupuesto": 430121,
+        "Gasto Real": 445537,
+        "Fecha Inicio": "21/02/2026",
+        "Fecha Fin": "17/08/2026",
+        "% Avance": 53,
+        "Estado": "En Progreso"
+      },
+      {
+        "Nombre": "Proyecto 31",
+        "Departamento": "RRHH",
+        "Presupuesto": 85279,
+        "Gasto Real": 48662,
+        "Fecha Inicio": "21/02/2026",
+        "Fecha Fin": "23/06/2026",
+        "% Avance": 76,
+        "Estado": "En Progreso"
+      },
+      {
+        "Nombre": "Proyecto 32",
+        "Departamento": "RRHH",
+        "Presupuesto": 73192,
+        "Gasto Real": 57205,
+        "Fecha Inicio": "01/01/2026",
+        "Fecha Fin": "17/07/2026",
+        "% Avance": 27,
+        "Estado": "En Progreso"
+      },
+      {
+        "Nombre": "Proyecto 33",
+        "Departamento": "RRHH",
+        "Presupuesto": 201657,
+        "Gasto Real": 133882,
+        "Fecha Inicio": "05/10/2025",
+        "Fecha Fin": "21/05/2026",
+        "% Avance": 73,
+        "Estado": "Pausado"
+      },
+      {
+        "Nombre": "Proyecto 34",
+        "Departamento": "RRHH",
+        "Presupuesto": 125109,
+        "Gasto Real": 148878,
+        "Fecha Inicio": "19/10/2025",
+        "Fecha Fin": "26/04/2026",
+        "% Avance": 52,
+        "Estado": "Pausado"
+      },
+      {
+        "Nombre": "Proyecto 35",
+        "Departamento": "Tecnología",
+        "Presupuesto": 341880,
+        "Gasto Real": 397936,
+        "Fecha Inicio": "16/01/2026",
+        "Fecha Fin": "08/08/2026",
+        "% Avance": 86,
+        "Estado": "Cancelado"
+      },
+      {
+        "Nombre": "Proyecto 36",
+        "Departamento": "Marketing",
+        "Presupuesto": 74580,
+        "Gasto Real": 88049,
+        "Fecha Inicio": "18/09/2025",
+        "Fecha Fin": "19/08/2026",
+        "% Avance": 48,
+        "Estado": "Pausado"
+      },
+      {
+        "Nombre": "Proyecto 37",
+        "Departamento": "Operaciones",
+        "Presupuesto": 264045,
+        "Gasto Real": 159602,
+        "Fecha Inicio": "25/11/2025",
+        "Fecha Fin": "17/04/2026",
+        "% Avance": 96,
+        "Estado": "Cancelado"
+      },
+      {
+        "Nombre": "Proyecto 38",
+        "Departamento": "RRHH",
+        "Presupuesto": 168145,
+        "Gasto Real": 119469,
+        "Fecha Inicio": "24/01/2026",
+        "Fecha Fin": "27/06/2026",
+        "% Avance": 7,
+        "Estado": "Cancelado"
+      },
+      {
+        "Nombre": "Proyecto 39",
+        "Departamento": "Finanzas",
+        "Presupuesto": 327868,
+        "Gasto Real": 194709,
+        "Fecha Inicio": "29/12/2025",
+        "Fecha Fin": "05/05/2026",
+        "% Avance": 26,
+        "Estado": "Pausado"
+      },
+      {
+        "Nombre": "Proyecto 40",
+        "Departamento": "Operaciones",
+        "Presupuesto": 285817,
+        "Gasto Real": 312396,
+        "Fecha Inicio": "06/02/2026",
+        "Fecha Fin": "16/07/2026",
+        "% Avance": 92,
+        "Estado": "Completado"
+      },
+      {
+        "Nombre": "Proyecto 41",
+        "Departamento": "Ventas",
+        "Presupuesto": 247744,
+        "Gasto Real": 240700,
+        "Fecha Inicio": "28/09/2025",
+        "Fecha Fin": "11/03/2026",
+        "% Avance": 9,
+        "Estado": "Completado"
+      },
+      {
+        "Nombre": "Proyecto 42",
+        "Departamento": "Marketing",
+        "Presupuesto": 402033,
+        "Gasto Real": 358289,
+        "Fecha Inicio": "30/10/2025",
+        "Fecha Fin": "23/04/2026",
+        "% Avance": 42,
+        "Estado": "Pausado"
+      },
+      {
+        "Nombre": "Proyecto 43",
+        "Departamento": "Ventas",
+        "Presupuesto": 149627,
+        "Gasto Real": 175580,
+        "Fecha Inicio": "30/01/2026",
+        "Fecha Fin": "01/07/2026",
+        "% Avance": 31,
+        "Estado": "Completado"
+      },
+      {
+        "Nombre": "Proyecto 44",
+        "Departamento": "Finanzas",
+        "Presupuesto": 175478,
+        "Gasto Real": 155553,
+        "Fecha Inicio": "19/12/2025",
+        "Fecha Fin": "06/06/2026",
+        "% Avance": 59,
+        "Estado": "Pausado"
+      },
+      {
+        "Nombre": "Proyecto 45",
+        "Departamento": "Tecnología",
+        "Presupuesto": 238557,
+        "Gasto Real": 204913,
+        "Fecha Inicio": "25/10/2025",
+        "Fecha Fin": "28/06/2026",
+        "% Avance": 12,
+        "Estado": "Cancelado"
+      },
+      {
+        "Nombre": "Proyecto 46",
+        "Departamento": "Tecnología",
+        "Presupuesto": 156497,
+        "Gasto Real": 118858,
+        "Fecha Inicio": "16/11/2025",
+        "Fecha Fin": "12/03/2026",
+        "% Avance": 72,
+        "Estado": "Completado"
+      },
+      {
+        "Nombre": "Proyecto 47",
+        "Departamento": "Operaciones",
+        "Presupuesto": 58503,
+        "Gasto Real": 39930,
+        "Fecha Inicio": "03/10/2025",
+        "Fecha Fin": "27/07/2026",
+        "% Avance": 92,
+        "Estado": "Cancelado"
+      },
+      {
+        "Nombre": "Proyecto 48",
+        "Departamento": "Tecnología",
+        "Presupuesto": 152860,
+        "Gasto Real": 111726,
+        "Fecha Inicio": "24/11/2025",
+        "Fecha Fin": "24/07/2026",
+        "% Avance": 31,
+        "Estado": "Cancelado"
+      },
+      {
+        "Nombre": "Proyecto 49",
+        "Departamento": "Marketing",
+        "Presupuesto": 409056,
+        "Gasto Real": 301185,
+        "Fecha Inicio": "27/10/2025",
+        "Fecha Fin": "12/08/2026",
+        "% Avance": 94,
+        "Estado": "Cancelado"
+      },
+      {
+        "Nombre": "Proyecto 50",
+        "Departamento": "Finanzas",
+        "Presupuesto": 434183,
+        "Gasto Real": 458706,
+        "Fecha Inicio": "17/01/2026",
+        "Fecha Fin": "05/04/2026",
+        "% Avance": 92,
+        "Estado": "Cancelado"
+      }
+    ],
+    "Presupuesto": [
+      {
+        "Mes": "Enero",
+        "Departamento": "Ventas",
+        "Presupuestado": 98247,
+        "Gastado": 104805,
+        "Varianza": 6558,
+        "% Ejecución": 106.6750129774955
+      },
+      {
+        "Mes": "Enero",
+        "Departamento": "RRHH",
+        "Presupuestado": 192117,
+        "Gastado": 210585,
+        "Varianza": 18468,
+        "% Ejecución": 109.6128921438498
+      },
+      {
+        "Mes": "Enero",
+        "Departamento": "Tecnología",
+        "Presupuestado": 65396,
+        "Gastado": 59482,
+        "Varianza": -5914,
+        "% Ejecución": 90.95663343323751
+      },
+      {
+        "Mes": "Enero",
+        "Departamento": "Finanzas",
+        "Presupuestado": 69485,
+        "Gastado": 74910,
+        "Varianza": 5425,
+        "% Ejecución": 107.8074404547744
+      },
+      {
+        "Mes": "Enero",
+        "Departamento": "Marketing",
+        "Presupuestado": 62717,
+        "Gastado": 63076,
+        "Varianza": 359,
+        "% Ejecución": 100.5724125835101
+      },
+      {
+        "Mes": "Enero",
+        "Departamento": "Operaciones",
+        "Presupuestado": 158106,
+        "Gastado": 119369,
+        "Varianza": -38737,
+        "% Ejecución": 75.49934853832238
+      },
+      {
+        "Mes": "Febrero",
+        "Departamento": "Ventas",
+        "Presupuestado": 110668,
+        "Gastado": 80476,
+        "Varianza": -30192,
+        "% Ejecución": 72.71840098312069
+      },
+      {
+        "Mes": "Febrero",
+        "Departamento": "RRHH",
+        "Presupuestado": 89591,
+        "Gastado": 63041,
+        "Varianza": -26550,
+        "% Ejecución": 70.36532687435123
+      },
+      {
+        "Mes": "Febrero",
+        "Departamento": "Tecnología",
+        "Presupuestado": 182574,
+        "Gastado": 161104,
+        "Varianza": -21470,
+        "% Ejecución": 88.24038472071598
+      },
+      {
+        "Mes": "Febrero",
+        "Departamento": "Finanzas",
+        "Presupuestado": 65846,
+        "Gastado": 62364,
+        "Varianza": -3482,
+        "% Ejecución": 94.71190353248488
+      },
+      {
+        "Mes": "Febrero",
+        "Departamento": "Marketing",
+        "Presupuestado": 176669,
+        "Gastado": 170258,
+        "Varianza": -6411,
+        "% Ejecución": 96.37118000328297
+      },
+      {
+        "Mes": "Febrero",
+        "Departamento": "Operaciones",
+        "Presupuestado": 54123,
+        "Gastado": 38029,
+        "Varianza": -16094,
+        "% Ejecución": 70.2640282319901
+      },
+      {
+        "Mes": "Marzo",
+        "Departamento": "Ventas",
+        "Presupuestado": 194610,
+        "Gastado": 168247,
+        "Varianza": -26363,
+        "% Ejecución": 86.45341965983249
+      },
+      {
+        "Mes": "Marzo",
+        "Departamento": "RRHH",
+        "Presupuestado": 54384,
+        "Gastado": 49585,
+        "Varianza": -4799,
+        "% Ejecución": 91.17571344513092
+      },
+      {
+        "Mes": "Marzo",
+        "Departamento": "Tecnología",
+        "Presupuestado": 122021,
+        "Gastado": 111563,
+        "Varianza": -10458,
+        "% Ejecución": 91.42934412928922
+      },
+      {
+        "Mes": "Marzo",
+        "Departamento": "Finanzas",
+        "Presupuestado": 125153,
+        "Gastado": 88465,
+        "Varianza": -36688,
+        "% Ejecución": 70.68548097129114
+      },
+      {
+        "Mes": "Marzo",
+        "Departamento": "Marketing",
+        "Presupuestado": 162872,
+        "Gastado": 166531,
+        "Varianza": 3659,
+        "% Ejecución": 102.2465494375952
+      },
+      {
+        "Mes": "Marzo",
+        "Departamento": "Operaciones",
+        "Presupuestado": 96993,
+        "Gastado": 72047,
+        "Varianza": -24946,
+        "% Ejecución": 74.28061818894147
+      },
+      {
+        "Mes": "Abril",
+        "Departamento": "Ventas",
+        "Presupuestado": 75248,
+        "Gastado": 68457,
+        "Varianza": -6791,
+        "% Ejecución": 90.97517541994472
+      },
+      {
+        "Mes": "Abril",
+        "Departamento": "RRHH",
+        "Presupuestado": 113168,
+        "Gastado": 87905,
+        "Varianza": -25263,
+        "% Ejecución": 77.67655167538527
+      },
+      {
+        "Mes": "Abril",
+        "Departamento": "Tecnología",
+        "Presupuestado": 188007,
+        "Gastado": 150587,
+        "Varianza": -37420,
+        "% Ejecución": 80.0964857691469
+      },
+      {
+        "Mes": "Abril",
+        "Departamento": "Finanzas",
+        "Presupuestado": 142914,
+        "Gastado": 115321,
+        "Varianza": -27593,
+        "% Ejecución": 80.69258435142814
+      },
+      {
+        "Mes": "Abril",
+        "Departamento": "Marketing",
+        "Presupuestado": 154044,
+        "Gastado": 112699,
+        "Varianza": -41345,
+        "% Ejecución": 73.1602658980551
+      },
+      {
+        "Mes": "Abril",
+        "Departamento": "Operaciones",
+        "Presupuestado": 156437,
+        "Gastado": 138227,
+        "Varianza": -18210,
+        "% Ejecución": 88.35953131292469
+      },
+      {
+        "Mes": "Mayo",
+        "Departamento": "Ventas",
+        "Presupuestado": 113755,
+        "Gastado": 124686,
+        "Varianza": 10931,
+        "% Ejecución": 109.6092479451453
+      },
+      {
+        "Mes": "Mayo",
+        "Departamento": "RRHH",
+        "Presupuestado": 109207,
+        "Gastado": 89548,
+        "Varianza": -19659,
+        "% Ejecución": 81.99840669554149
+      },
+      {
+        "Mes": "Mayo",
+        "Departamento": "Tecnología",
+        "Presupuestado": 71133,
+        "Gastado": 68393,
+        "Varianza": -2740,
+        "% Ejecución": 96.14806067507345
+      },
+      {
+        "Mes": "Mayo",
+        "Departamento": "Finanzas",
+        "Presupuestado": 58305,
+        "Gastado": 42994,
+        "Varianza": -15311,
+        "% Ejecución": 73.7398164822914
+      },
+      {
+        "Mes": "Mayo",
+        "Departamento": "Marketing",
+        "Presupuestado": 149421,
+        "Gastado": 127137,
+        "Varianza": -22284,
+        "% Ejecución": 85.08643363382657
+      },
+      {
+        "Mes": "Mayo",
+        "Departamento": "Operaciones",
+        "Presupuestado": 174781,
+        "Gastado": 126269,
+        "Varianza": -48512,
+        "% Ejecución": 72.24412264490991
+      },
+      {
+        "Mes": "Junio",
+        "Departamento": "Ventas",
+        "Presupuestado": 52477,
+        "Gastado": 51487,
+        "Varianza": -990,
+        "% Ejecución": 98.1134592297578
+      },
+      {
+        "Mes": "Junio",
+        "Departamento": "RRHH",
+        "Presupuestado": 71675,
+        "Gastado": 64503,
+        "Varianza": -7172,
+        "% Ejecución": 89.99372166027206
+      },
+      {
+        "Mes": "Junio",
+        "Departamento": "Tecnología",
+        "Presupuestado": 163746,
+        "Gastado": 156862,
+        "Varianza": -6884,
+        "% Ejecución": 95.79592783945867
+      },
+      {
+        "Mes": "Junio",
+        "Departamento": "Finanzas",
+        "Presupuestado": 136840,
+        "Gastado": 126760,
+        "Varianza": -10080,
+        "% Ejecución": 92.63373282665887
+      },
+      {
+        "Mes": "Junio",
+        "Departamento": "Marketing",
+        "Presupuestado": 74998,
+        "Gastado": 79341,
+        "Varianza": 4343,
+        "% Ejecución": 105.7908210885624
+      },
+      {
+        "Mes": "Junio",
+        "Departamento": "Operaciones",
+        "Presupuestado": 61154,
+        "Gastado": 48428,
+        "Varianza": -12726,
+        "% Ejecución": 79.19024103084017
+      },
+      {
+        "Mes": "Julio",
+        "Departamento": "Ventas",
+        "Presupuestado": 198579,
+        "Gastado": 176775,
+        "Varianza": -21804,
+        "% Ejecución": 89.01998700768964
+      },
+      {
+        "Mes": "Julio",
+        "Departamento": "RRHH",
+        "Presupuestado": 62205,
+        "Gastado": 66538,
+        "Varianza": 4333,
+        "% Ejecución": 106.9656780001608
+      },
+      {
+        "Mes": "Julio",
+        "Departamento": "Tecnología",
+        "Presupuestado": 123498,
+        "Gastado": 130873,
+        "Varianza": 7375,
+        "% Ejecución": 105.9717566276377
+      },
+      {
+        "Mes": "Julio",
+        "Departamento": "Finanzas",
+        "Presupuestado": 197720,
+        "Gastado": 190452,
+        "Varianza": -7268,
+        "% Ejecución": 96.32409467934453
+      },
+      {
+        "Mes": "Julio",
+        "Departamento": "Marketing",
+        "Presupuestado": 97016,
+        "Gastado": 103953,
+        "Varianza": 6937,
+        "% Ejecución": 107.1503669497815
+      },
+      {
+        "Mes": "Julio",
+        "Departamento": "Operaciones",
+        "Presupuestado": 132440,
+        "Gastado": 93537,
+        "Varianza": -38903,
+        "% Ejecución": 70.62594382361824
+      },
+      {
+        "Mes": "Agosto",
+        "Departamento": "Ventas",
+        "Presupuestado": 104305,
+        "Gastado": 97505,
+        "Varianza": -6800,
+        "% Ejecución": 93.48065768659221
+      },
+      {
+        "Mes": "Agosto",
+        "Departamento": "RRHH",
+        "Presupuestado": 154410,
+        "Gastado": 165458,
+        "Varianza": 11048,
+        "% Ejecución": 107.1549770092611
+      },
+      {
+        "Mes": "Agosto",
+        "Departamento": "Tecnología",
+        "Presupuestado": 128453,
+        "Gastado": 98263,
+        "Varianza": -30190,
+        "% Ejecución": 76.49724023572824
+      },
+      {
+        "Mes": "Agosto",
+        "Departamento": "Finanzas",
+        "Presupuestado": 113038,
+        "Gastado": 104749,
+        "Varianza": -8289,
+        "% Ejecución": 92.66706771174296
+      },
+      {
+        "Mes": "Agosto",
+        "Departamento": "Marketing",
+        "Presupuestado": 152015,
+        "Gastado": 147578,
+        "Varianza": -4437,
+        "% Ejecución": 97.08120909120811
+      },
+      {
+        "Mes": "Agosto",
+        "Departamento": "Operaciones",
+        "Presupuestado": 191705,
+        "Gastado": 159631,
+        "Varianza": -32074,
+        "% Ejecución": 83.2690853133721
+      },
+      {
+        "Mes": "Septiembre",
+        "Departamento": "Ventas",
+        "Presupuestado": 86687,
+        "Gastado": 88091,
+        "Varianza": 1404,
+        "% Ejecución": 101.6196200122279
+      },
+      {
+        "Mes": "Septiembre",
+        "Departamento": "RRHH",
+        "Presupuestado": 70559,
+        "Gastado": 63525,
+        "Varianza": -7034,
+        "% Ejecución": 90.03103785484488
+      },
+      {
+        "Mes": "Septiembre",
+        "Departamento": "Tecnología",
+        "Presupuestado": 140664,
+        "Gastado": 101486,
+        "Varianza": -39178,
+        "% Ejecución": 72.1478132286868
+      },
+      {
+        "Mes": "Septiembre",
+        "Departamento": "Finanzas",
+        "Presupuestado": 164580,
+        "Gastado": 130488,
+        "Varianza": -34092,
+        "% Ejecución": 79.28545388261028
+      },
+      {
+        "Mes": "Septiembre",
+        "Departamento": "Marketing",
+        "Presupuestado": 69927,
+        "Gastado": 58475,
+        "Varianza": -11452,
+        "% Ejecución": 83.62292104623393
+      },
+      {
+        "Mes": "Septiembre",
+        "Departamento": "Operaciones",
+        "Presupuestado": 153993,
+        "Gastado": 167477,
+        "Varianza": 13484,
+        "% Ejecución": 108.7562421668517
+      },
+      {
+        "Mes": "Octubre",
+        "Departamento": "Ventas",
+        "Presupuestado": 135557,
+        "Gastado": 96496,
+        "Varianza": -39061,
+        "% Ejecución": 71.184815243772
+      },
+      {
+        "Mes": "Octubre",
+        "Departamento": "RRHH",
+        "Presupuestado": 121651,
+        "Gastado": 123283,
+        "Varianza": 1632,
+        "% Ejecución": 101.3415426095963
+      },
+      {
+        "Mes": "Octubre",
+        "Departamento": "Tecnología",
+        "Presupuestado": 168109,
+        "Gastado": 150666,
+        "Varianza": -17443,
+        "% Ejecución": 89.62399395630216
+      },
+      {
+        "Mes": "Octubre",
+        "Departamento": "Finanzas",
+        "Presupuestado": 143273,
+        "Gastado": 131985,
+        "Varianza": -11288,
+        "% Ejecución": 92.12133479441347
+      },
+      {
+        "Mes": "Octubre",
+        "Departamento": "Marketing",
+        "Presupuestado": 148415,
+        "Gastado": 129527,
+        "Varianza": -18888,
+        "% Ejecución": 87.27352356567732
+      },
+      {
+        "Mes": "Octubre",
+        "Departamento": "Operaciones",
+        "Presupuestado": 149633,
+        "Gastado": 109872,
+        "Varianza": -39761,
+        "% Ejecución": 73.4276529909846
+      },
+      {
+        "Mes": "Noviembre",
+        "Departamento": "Ventas",
+        "Presupuestado": 127431,
+        "Gastado": 129880,
+        "Varianza": 2449,
+        "% Ejecución": 101.9218243598496
+      },
+      {
+        "Mes": "Noviembre",
+        "Departamento": "RRHH",
+        "Presupuestado": 69269,
+        "Gastado": 50761,
+        "Varianza": -18508,
+        "% Ejecución": 73.28097706044551
+      },
+      {
+        "Mes": "Noviembre",
+        "Departamento": "Tecnología",
+        "Presupuestado": 90428,
+        "Gastado": 77044,
+        "Varianza": -13384,
+        "% Ejecución": 85.19927456097669
+      },
+      {
+        "Mes": "Noviembre",
+        "Departamento": "Finanzas",
+        "Presupuestado": 90442,
+        "Gastado": 90067,
+        "Varianza": -375,
+        "% Ejecución": 99.5853696291546
+      },
+      {
+        "Mes": "Noviembre",
+        "Departamento": "Marketing",
+        "Presupuestado": 133015,
+        "Gastado": 112301,
+        "Varianza": -20714,
+        "% Ejecución": 84.42732022704206
+      },
+      {
+        "Mes": "Noviembre",
+        "Departamento": "Operaciones",
+        "Presupuestado": 73991,
+        "Gastado": 51947,
+        "Varianza": -22044,
+        "% Ejecución": 70.20718736062494
+      },
+      {
+        "Mes": "Diciembre",
+        "Departamento": "Ventas",
+        "Presupuestado": 130810,
+        "Gastado": 114837,
+        "Varianza": -15973,
+        "% Ejecución": 87.78915985016435
+      },
+      {
+        "Mes": "Diciembre",
+        "Departamento": "RRHH",
+        "Presupuestado": 120717,
+        "Gastado": 89438,
+        "Varianza": -31279,
+        "% Ejecución": 74.08898498140279
+      },
+      {
+        "Mes": "Diciembre",
+        "Departamento": "Tecnología",
+        "Presupuestado": 72884,
+        "Gastado": 56481,
+        "Varianza": -16403,
+        "% Ejecución": 77.49437462268811
+      },
+      {
+        "Mes": "Diciembre",
+        "Departamento": "Finanzas",
+        "Presupuestado": 167661,
+        "Gastado": 154716,
+        "Varianza": -12945,
+        "% Ejecución": 92.27906310948879
+      },
+      {
+        "Mes": "Diciembre",
+        "Departamento": "Marketing",
+        "Presupuestado": 184333,
+        "Gastado": 159119,
+        "Varianza": -25214,
+        "% Ejecución": 86.32149425225
+      },
+      {
+        "Mes": "Diciembre",
+        "Departamento": "Operaciones",
+        "Presupuestado": 56884,
+        "Gastado": 41857,
+        "Varianza": -15027,
+        "% Ejecución": 73.58308135855425
+      }
+    ],
+    "Indicadores": [
+      {
+        "Mes": "Enero",
+        "Ingresos": 1662283,
+        "Gastos": 877551,
+        "Utilidad": 784732,
+        "ROI (%)": 89.42295091681281,
+        "Clientes Activos": 126,
+        "Tasa Retención (%)": 90,
+        "NPS": 64,
+        "Productividad Promedio": 70
+      },
+      {
+        "Mes": "Febrero",
+        "Ingresos": 1112048,
+        "Gastos": 694076,
+        "Utilidad": 417972,
+        "ROI (%)": 60.21991827984255,
+        "Clientes Activos": 149,
+        "Tasa Retención (%)": 82,
+        "NPS": 75,
+        "Productividad Promedio": 77
+      },
+      {
+        "Mes": "Marzo",
+        "Ingresos": 1699487,
+        "Gastos": 1115426,
+        "Utilidad": 584061,
+        "ROI (%)": 52.36214683896556,
+        "Clientes Activos": 137,
+        "Tasa Retención (%)": 92,
+        "NPS": 50,
+        "Productividad Promedio": 74
+      },
+      {
+        "Mes": "Abril",
+        "Ingresos": 1063963,
+        "Gastos": 628099,
+        "Utilidad": 435864,
+        "ROI (%)": 69.39415601680626,
+        "Clientes Activos": 113,
+        "Tasa Retención (%)": 84,
+        "NPS": 44,
+        "Productividad Promedio": 75
+      },
+      {
+        "Mes": "Mayo",
+        "Ingresos": 1411582,
+        "Gastos": 822653,
+        "Utilidad": 588929,
+        "ROI (%)": 71.58899317209078,
+        "Clientes Activos": 88,
+        "Tasa Retención (%)": 95,
+        "NPS": 44,
+        "Productividad Promedio": 81
+      },
+      {
+        "Mes": "Junio",
+        "Ingresos": 1027852,
+        "Gastos": 805082,
+        "Utilidad": 222770,
+        "ROI (%)": 27.67047331824584,
+        "Clientes Activos": 142,
+        "Tasa Retención (%)": 95,
+        "NPS": 78,
+        "Productividad Promedio": 89
+      },
+      {
+        "Mes": "Julio",
+        "Ingresos": 910094,
+        "Gastos": 580056,
+        "Utilidad": 330038,
+        "ROI (%)": 56.89760988594205,
+        "Clientes Activos": 67,
+        "Tasa Retención (%)": 89,
+        "NPS": 40,
+        "Productividad Promedio": 82
+      },
+      {
+        "Mes": "Agosto",
+        "Ingresos": 1196709,
+        "Gastos": 900504,
+        "Utilidad": 296205,
+        "ROI (%)": 32.89324644865543,
+        "Clientes Activos": 98,
+        "Tasa Retención (%)": 90,
+        "NPS": 68,
+        "Productividad Promedio": 80
+      },
+      {
+        "Mes": "Septiembre",
+        "Ingresos": 1403067,
+        "Gastos": 1044783,
+        "Utilidad": 358284,
+        "ROI (%)": 34.29267130112186,
+        "Clientes Activos": 133,
+        "Tasa Retención (%)": 84,
+        "NPS": 59,
+        "Productividad Promedio": 80
+      },
+      {
+        "Mes": "Octubre",
+        "Ingresos": 1765025,
+        "Gastos": 1384103,
+        "Utilidad": 380922,
+        "ROI (%)": 27.52121771284363,
+        "Clientes Activos": 75,
+        "Tasa Retención (%)": 95,
+        "NPS": 60,
+        "Productividad Promedio": 75
+      },
+      {
+        "Mes": "Noviembre",
+        "Ingresos": 1335168,
+        "Gastos": 1055607,
+        "Utilidad": 279561,
+        "ROI (%)": 26.48343559677039,
+        "Clientes Activos": 87,
+        "Tasa Retención (%)": 95,
+        "NPS": 76,
+        "Productividad Promedio": 95
+      },
+      {
+        "Mes": "Diciembre",
+        "Ingresos": 1008400,
+        "Gastos": 602787,
+        "Utilidad": 405613,
+        "ROI (%)": 67.2896064447309,
+        "Clientes Activos": 85,
+        "Tasa Retención (%)": 92,
+        "NPS": 63,
+        "Productividad Promedio": 73
+      }
+    ],
+    "Marketing": [
+      {
+        "Campaña": "Webinar",
+        "Canal": "Email",
+        "Fecha Inicio": "01/10/2025",
+        "Inversión": 36758,
+        "Alcance": 24583,
+        "Clics": 1754,
+        "Conversiones": 328,
+        "Costo por Conversión": 112.0670731707317,
+        "ROI Campaña (%)": 346.1613798356821
+      },
+      {
+        "Campaña": "Blog",
+        "Canal": "Display",
+        "Fecha Inicio": "07/01/2026",
+        "Inversión": 29734,
+        "Alcance": 39185,
+        "Clics": 3323,
+        "Conversiones": 223,
+        "Costo por Conversión": 133.3363228699552,
+        "ROI Campaña (%)": 274.9915921167687
+      },
+      {
+        "Campaña": "Podcast",
+        "Canal": "Display",
+        "Fecha Inicio": "10/09/2025",
+        "Inversión": 33722,
+        "Alcance": 19242,
+        "Clics": 1289,
+        "Conversiones": 142,
+        "Costo por Conversión": 237.4788732394366,
+        "ROI Campaña (%)": 110.5450447778898
+      },
+      {
+        "Campaña": "Blog",
+        "Canal": "Email",
+        "Fecha Inicio": "13/11/2025",
+        "Inversión": 25706,
+        "Alcance": 10694,
+        "Clics": 539,
+        "Conversiones": 107,
+        "Costo por Conversión": 240.2429906542056,
+        "ROI Campaña (%)": 108.1226172877927
+      },
+      {
+        "Campaña": "Webinar",
+        "Canal": "Display",
+        "Fecha Inicio": "16/10/2025",
+        "Inversión": 34201,
+        "Alcance": 91663,
+        "Clics": 4367,
+        "Conversiones": 258,
+        "Costo por Conversión": 132.562015503876,
+        "ROI Campaña (%)": 277.1819537440426
+      },
+      {
+        "Campaña": "Google Ads",
+        "Canal": "Influencers",
+        "Fecha Inicio": "15/10/2025",
+        "Inversión": 39916,
+        "Alcance": 84647,
+        "Clics": 7812,
+        "Conversiones": 604,
+        "Costo por Conversión": 66.08609271523179,
+        "ROI Campaña (%)": 656.5888365567691
+      },
+      {
+        "Campaña": "Email",
+        "Canal": "Influencers",
+        "Fecha Inicio": "12/09/2025",
+        "Inversión": 24265,
+        "Alcance": 22802,
+        "Clics": 1555,
+        "Conversiones": 94,
+        "Costo por Conversión": 258.1382978723404,
+        "ROI Campaña (%)": 93.69462188337111
+      },
+      {
+        "Campaña": "Blog",
+        "Canal": "Influencers",
+        "Fecha Inicio": "17/09/2025",
+        "Inversión": 27189,
+        "Alcance": 99655,
+        "Clics": 3970,
+        "Conversiones": 988,
+        "Costo por Conversión": 27.51923076923077,
+        "ROI Campaña (%)": 1716.911250873515
+      },
+      {
+        "Campaña": "Redes Sociales",
+        "Canal": "Social Media",
+        "Fecha Inicio": "04/02/2026",
+        "Inversión": 17956,
+        "Alcance": 30098,
+        "Clics": 1684,
+        "Conversiones": 302,
+        "Costo por Conversión": 59.45695364238411,
+        "ROI Campaña (%)": 740.9445310759635
+      },
+      {
+        "Campaña": "Webinar",
+        "Canal": "Influencers",
+        "Fecha Inicio": "05/10/2025",
+        "Inversión": 15485,
+        "Alcance": 59429,
+        "Clics": 2595,
+        "Conversiones": 430,
+        "Costo por Conversión": 36.01162790697674,
+        "ROI Campaña (%)": 1288.440426218922
+      },
+      {
+        "Campaña": "Blog",
+        "Canal": "Video",
+        "Fecha Inicio": "06/09/2025",
+        "Inversión": 33798,
+        "Alcance": 20758,
+        "Clics": 852,
+        "Conversiones": 47,
+        "Costo por Conversión": 719.1063829787234,
+        "ROI Campaña (%)": -30.46925853600805
+      },
+      {
+        "Campaña": "Redes Sociales",
+        "Canal": "Search",
+        "Fecha Inicio": "15/11/2025",
+        "Inversión": 6626,
+        "Alcance": 16213,
+        "Clics": 1375,
+        "Conversiones": 319,
+        "Costo por Conversión": 20.77115987460815,
+        "ROI Campaña (%)": 2307.183821309991
+      },
+      {
+        "Campaña": "Google Ads",
+        "Canal": "Search",
+        "Fecha Inicio": "04/12/2025",
+        "Inversión": 30840,
+        "Alcance": 28114,
+        "Clics": 1599,
+        "Conversiones": 219,
+        "Costo por Conversión": 140.8219178082192,
+        "ROI Campaña (%)": 255.0583657587549
+      },
+      {
+        "Campaña": "Redes Sociales",
+        "Canal": "Display",
+        "Fecha Inicio": "04/09/2025",
+        "Inversión": 30651,
+        "Alcance": 42800,
+        "Clics": 686,
+        "Conversiones": 41,
+        "Costo por Conversión": 747.5853658536586,
+        "ROI Campaña (%)": -33.11800593781606
+      },
+      {
+        "Campaña": "Blog",
+        "Canal": "Social Media",
+        "Fecha Inicio": "24/02/2026",
+        "Inversión": 23483,
+        "Alcance": 85930,
+        "Clics": 1705,
+        "Conversiones": 426,
+        "Costo por Conversión": 55.1244131455399,
+        "ROI Campaña (%)": 807.0391346931823
+      },
+      {
+        "Campaña": "Blog",
+        "Canal": "Email",
+        "Fecha Inicio": "20/10/2025",
+        "Inversión": 12432,
+        "Alcance": 73339,
+        "Clics": 1790,
+        "Conversiones": 340,
+        "Costo por Conversión": 36.56470588235294,
+        "ROI Campaña (%)": 1267.438867438867
+      },
+      {
+        "Campaña": "LinkedIn",
+        "Canal": "Email",
+        "Fecha Inicio": "18/11/2025",
+        "Inversión": 42271,
+        "Alcance": 25176,
+        "Clics": 674,
+        "Conversiones": 144,
+        "Costo por Conversión": 293.5486111111111,
+        "ROI Campaña (%)": 70.32954034680986
+      },
+      {
+        "Campaña": "LinkedIn",
+        "Canal": "Social Media",
+        "Fecha Inicio": "25/09/2025",
+        "Inversión": 13931,
+        "Alcance": 59926,
+        "Clics": 3793,
+        "Conversiones": 558,
+        "Costo por Conversión": 24.96594982078853,
+        "ROI Campaña (%)": 1902.727729524083
+      },
+      {
+        "Campaña": "Blog",
+        "Canal": "Email",
+        "Fecha Inicio": "08/01/2026",
+        "Inversión": 19241,
+        "Alcance": 99608,
+        "Clics": 7305,
+        "Conversiones": 1818,
+        "Costo por Conversión": 10.58360836083608,
+        "ROI Campaña (%)": 4624.286679486513
+      },
+      {
+        "Campaña": "Webinar",
+        "Canal": "Social Media",
+        "Fecha Inicio": "15/10/2025",
+        "Inversión": 13252,
+        "Alcance": 48945,
+        "Clics": 1925,
+        "Conversiones": 316,
+        "Costo por Conversión": 41.9367088607595,
+        "ROI Campaña (%)": 1092.272864473287
+      },
+      {
+        "Campaña": "Google Ads",
+        "Canal": "Influencers",
+        "Fecha Inicio": "27/10/2025",
+        "Inversión": 35584,
+        "Alcance": 84769,
+        "Clics": 3238,
+        "Conversiones": 476,
+        "Costo por Conversión": 74.75630252100841,
+        "ROI Campaña (%)": 568.839928057554
+      },
+      {
+        "Campaña": "LinkedIn",
+        "Canal": "Video",
+        "Fecha Inicio": "31/01/2026",
+        "Inversión": 23801,
+        "Alcance": 47135,
+        "Clics": 4058,
+        "Conversiones": 829,
+        "Costo por Conversión": 28.71049457177322,
+        "ROI Campaña (%)": 1641.523465400614
+      },
+      {
+        "Campaña": "Podcast",
+        "Canal": "Influencers",
+        "Fecha Inicio": "02/09/2025",
+        "Inversión": 20493,
+        "Alcance": 81541,
+        "Clics": 5146,
+        "Conversiones": 1121,
+        "Costo por Conversión": 18.28099910793934,
+        "ROI Campaña (%)": 2635.080271312155
+      },
+      {
+        "Campaña": "Google Ads",
+        "Canal": "Social Media",
+        "Fecha Inicio": "30/12/2025",
+        "Inversión": 21013,
+        "Alcance": 16328,
+        "Clics": 432,
+        "Conversiones": 96,
+        "Costo por Conversión": 218.8854166666667,
+        "ROI Campaña (%)": 128.4300195117308
+      },
+      {
+        "Campaña": "Webinar",
+        "Canal": "Display",
+        "Fecha Inicio": "14/11/2025",
+        "Inversión": 40087,
+        "Alcance": 19070,
+        "Clics": 1177,
+        "Conversiones": 183,
+        "Costo por Conversión": 219.0546448087432,
+        "ROI Campaña (%)": 128.253548531943
+      },
+      {
+        "Campaña": "LinkedIn",
+        "Canal": "Influencers",
+        "Fecha Inicio": "15/10/2025",
+        "Inversión": 46444,
+        "Alcance": 85575,
+        "Clics": 8023,
+        "Conversiones": 748,
+        "Costo por Conversión": 62.09090909090909,
+        "ROI Campaña (%)": 705.2708638360175
+      },
+      {
+        "Campaña": "Email",
+        "Canal": "Display",
+        "Fecha Inicio": "18/12/2025",
+        "Inversión": 10194,
+        "Alcance": 25523,
+        "Clics": 977,
+        "Conversiones": 159,
+        "Costo por Conversión": 64.11320754716981,
+        "ROI Campaña (%)": 679.8705120659212
+      },
+      {
+        "Campaña": "Redes Sociales",
+        "Canal": "Search",
+        "Fecha Inicio": "27/02/2026",
+        "Inversión": 32759,
+        "Alcance": 18895,
+        "Clics": 520,
+        "Conversiones": 75,
+        "Costo por Conversión": 436.7866666666667,
+        "ROI Campaña (%)": 14.47235874110931
+      },
+      {
+        "Campaña": "Webinar",
+        "Canal": "Video",
+        "Fecha Inicio": "15/09/2025",
+        "Inversión": 33438,
+        "Alcance": 54626,
+        "Clics": 3912,
+        "Conversiones": 602,
+        "Costo por Conversión": 55.54485049833887,
+        "ROI Campaña (%)": 800.1734553502004
+      },
+      {
+        "Campaña": "Podcast",
+        "Canal": "Display",
+        "Fecha Inicio": "27/10/2025",
+        "Inversión": 11961,
+        "Alcance": 11835,
+        "Clics": 720,
+        "Conversiones": 179,
+        "Costo por Conversión": 66.82122905027933,
+        "ROI Campaña (%)": 648.2651952177912
+      }
+    ]
+  },
+  "summary": {
+    "sourceFile": "Snapshot público anonimizado",
+    "sourceSha256": "public-anonymized-snapshot",
+    "generatedAt": "2026-12-10T19:26:09",
+    "rowCounts": {
+      "Empleados": 50,
+      "Ventas": 150,
+      "Clientes": 100,
+      "Proyectos": 50,
+      "Presupuesto": 72,
+      "Indicadores": 12,
+      "Marketing": 30
+    },
+    "employees": {
+      "avgSalary": 3745.76,
+      "avgProductivity": 81.08,
+      "avgSatisfaction": 7.86,
+      "departments": [
+        "Finanzas",
+        "Marketing",
+        "Operaciones",
+        "RRHH",
+        "Tecnología",
+        "Ventas"
+      ]
+    },
+    "sales": {
+      "total": 10269030.0,
+      "completedTotal": 3556822.0,
+      "byStatus": {
+        "Cancelada": 47,
+        "Completada": 49,
+        "Pendiente": 54
+      }
+    },
+    "clients": {
+      "total": 100,
+      "active": 42,
+      "sectors": {
+        "Educación": 17,
+        "Finanzas": 15,
+        "Manufactura": 18,
+        "Retail": 21,
+        "Salud": 15,
+        "Tecnología": 14
+      }
+    },
+    "projects": {
+      "budget": 13767171.0,
+      "spend": 11401818.0,
+      "avgProgress": 54.32,
+      "byStatus": {
+        "Cancelado": 15,
+        "Completado": 14,
+        "En Progreso": 8,
+        "Pausado": 13
+      }
+    },
+    "marketing": {
+      "investment": 787231.0,
+      "conversions": 12172,
+      "bestCampaign": {
+        "Campaña": "Blog",
+        "Canal": "Email",
+        "Fecha Inicio": "08/01/2026",
+        "Inversión": 19241,
+        "Alcance": 99608,
+        "Clics": 7305,
+        "Conversiones": 1818,
+        "Costo por Conversión": 10.58360836083608,
+        "ROI Campaña (%)": 4624.286679486513
+      }
+    },
+    "indicators": {
+      "revenue": 15595678.0,
+      "expenses": 10510727.0,
+      "avgRoi": 51.34,
+      "avgNps": 60.08
+    },
+    "relationships": {
+      "salesExecutorToEmployee": true,
+      "salesSector": false,
+      "notes": [
+        "Los nombres de empleados y cuentas fueron anonimizados para la publicación pública.",
+        "Se eliminaron correos, teléfonos, direcciones e identificadores personales.",
+        "Ventas se relaciona con Empleados mediante nombres anonimizados exactos."
+      ]
+    }
+  }
+}

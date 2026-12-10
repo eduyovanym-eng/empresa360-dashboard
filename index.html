@@ -1,0 +1,148 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Empresa 360, dashboard ejecutivo interactivo para análisis empresarial">
+  <title>Empresa 360 · Dashboard Ejecutivo</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.4/dist/chart.umd.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/xlsx@0.18.5/dist/xlsx.full.min.js"></script>
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar" id="sidebar">
+      <div class="brand-lockup">
+        <div class="brand-mark" aria-hidden="true"><span></span><span></span><span></span></div>
+        <div>
+          <div class="eyebrow">CONTROL CENTER</div>
+          <div class="brand-name">Empresa 360</div>
+        </div>
+      </div>
+      <div class="sidebar-divider"></div>
+      <nav class="main-nav" aria-label="Navegación principal">
+        <button class="nav-item active" data-tab="overview"><span class="nav-icon">◈</span><span>Visión general</span><span class="nav-count">01</span></button>
+        <button class="nav-item" data-tab="hr"><span class="nav-icon">◎</span><span>Recursos humanos</span><span class="nav-count">02</span></button>
+        <button class="nav-item" data-tab="finance"><span class="nav-icon">◌</span><span>Análisis financiero</span><span class="nav-count">03</span></button>
+        <button class="nav-item" data-tab="marketing"><span class="nav-icon">⌁</span><span>Marketing</span><span class="nav-count">04</span></button>
+      </nav>
+      <div class="sidebar-bottom">
+        <div class="data-status-card">
+          <div class="status-head"><span class="status-dot"></span><span>Dataset activo</span></div>
+          <strong id="sourceName">Base_Datos_Empresa (4).xlsx</strong>
+          <small id="sourceRows">— registros analizados</small>
+          <div class="source-progress"><span id="sourceProgress"></span></div>
+        </div>
+        <button class="side-action" id="openAuditBtn"><span>◫</span> Ver control de calidad</button>
+        <button class="side-action" id="darkModeBtn"><span id="themeIcon">◐</span> Cambiar apariencia</button>
+      </div>
+    </aside>
+
+    <main class="main-content">
+      <header class="topbar">
+        <button class="mobile-menu" id="mobileMenu" aria-label="Abrir navegación">☰</button>
+        <div class="topbar-title">
+          <div class="breadcrumb">Empresa 360 <span>/</span> <strong id="breadcrumbTab">Visión general</strong></div>
+          <h1 id="pageTitle">Panorama ejecutivo</h1>
+          <p id="pageSubtitle">Una lectura transversal del pulso operativo, financiero y comercial.</p>
+        </div>
+        <div class="topbar-actions">
+          <div class="live-badge"><span class="status-dot"></span> En línea <small id="lastUpdated">—</small></div>
+          <button class="icon-button" id="refreshBtn" aria-label="Actualizar análisis" title="Actualizar análisis">↻</button>
+          <button class="primary-button" id="loadExcelBtn"><span>＋</span> Cargar base de datos</button>
+          <input type="file" id="excelInput" accept=".xlsx,.xls" hidden>
+        </div>
+      </header>
+
+      <section class="filter-strip" aria-label="Filtros globales">
+        <div class="filter-intro"><span class="filter-label">FILTROS GLOBALES</span><span class="filter-scope" id="filterScope">Todos los datos</span></div>
+        <label class="select-control"><span>Departamento</span><select id="departmentFilter"><option value="all">Todos los departamentos</option></select></label>
+        <label class="select-control"><span>Sector de cliente</span><select id="sectorFilter"><option value="all">Todos los sectores</option></select></label>
+        <button class="clear-button" id="clearFilters">Limpiar filtros</button>
+      </section>
+
+      <section class="content-area" id="contentArea">
+        <div class="loading-state" id="loadingState"><div class="loader"></div><strong>Preparando el centro de control</strong><span>Cargando el snapshot y calculando indicadores…</span></div>
+        <div id="dashboardContent" hidden>
+          <section class="tab-panel active" id="tab-overview" data-panel="overview">
+            <div class="section-heading"><div><span class="section-kicker">01 / VISTA EJECUTIVA</span><h2>El negocio, en una sola mirada</h2></div><div class="heading-note"><span class="pulse-line"></span><span id="overviewNarrative">Snapshot consolidado de la operación.</span></div></div>
+            <div class="kpi-grid" id="overviewKpis"></div>
+            <div class="dashboard-grid overview-grid">
+              <article class="panel panel-wide chart-panel">
+                <div class="panel-heading"><div><span class="panel-kicker">EVOLUCIÓN MENSUAL</span><h3>Ingresos vs. gastos</h3></div><span class="panel-meta">12 meses · moneda base</span></div>
+                <div class="chart-wrap chart-lg"><canvas id="overviewLineChart"></canvas></div>
+              </article>
+              <article class="panel chart-panel sector-panel">
+                <div class="panel-heading"><div><span class="panel-kicker">CARTERA</span><h3>Clientes por sector</h3></div><span class="panel-meta" id="sectorPanelMeta">100 clientes</span></div>
+                <div class="donut-layout"><div class="chart-wrap chart-donut"><canvas id="sectorDonutChart"></canvas></div><div class="legend-list" id="sectorLegend"></div></div>
+              </article>
+              <article class="panel panel-wide chart-panel">
+                <div class="panel-heading"><div><span class="panel-kicker">PROFUNDIDAD OPERATIVA</span><h3>Presupuesto por departamento</h3></div><span class="panel-meta">Presupuestado vs. gastado</span></div>
+                <div class="chart-wrap chart-md"><canvas id="budgetBarChart"></canvas></div>
+              </article>
+              <article class="panel depth-panel">
+                <div class="panel-heading"><div><span class="panel-kicker">CAPA 3D SUTIL</span><h3>Estado de proyectos</h3></div><span class="panel-meta">avance promedio <b id="projectAvgProgress">—</b></span></div>
+                <div class="project-bars" id="projectBars"></div>
+                <div class="depth-footer"><span>La perspectiva añade jerarquía, no altera las escalas.</span><span class="mini-orbit" aria-hidden="true"></span></div>
+              </article>
+            </div>
+            <section class="insight-banner" id="overviewInsight"></section>
+            <section class="analysis-section" id="overviewAnalysis"></section>
+          </section>
+
+          <section class="tab-panel" id="tab-hr" data-panel="hr">
+            <div class="section-heading"><div><span class="section-kicker">02 / PERSONAS Y CAPACIDAD</span><h2>El talento detrás del resultado</h2></div><div class="heading-note"><span class="pulse-line sage"></span><span id="hrNarrative">—</span></div></div>
+            <div class="kpi-grid" id="hrKpis"></div>
+            <div class="dashboard-grid hr-grid">
+              <article class="panel panel-wide chart-panel"><div class="panel-heading"><div><span class="panel-kicker">COMPENSACIÓN</span><h3>Salario promedio por departamento</h3></div><span class="panel-meta">COP · promedio</span></div><div class="chart-wrap chart-lg"><canvas id="salaryBarChart"></canvas></div></article>
+              <article class="panel chart-panel"><div class="panel-heading"><div><span class="panel-kicker">MATRIZ DE CLIMA</span><h3>Productividad vs. satisfacción</h3></div><span class="panel-meta">cada punto = empleado</span></div><div class="chart-wrap chart-lg"><canvas id="peopleScatterChart"></canvas></div></article>
+              <article class="panel panel-full table-panel"><div class="panel-heading"><div><span class="panel-kicker">RANKING OPERATIVO</span><h3>Top 10 empleados por productividad</h3></div><div class="table-actions"><input class="table-search" id="employeeSearch" placeholder="Buscar nombre o cargo" aria-label="Buscar empleados"><button class="ghost-button" id="exportEmployees">Exportar CSV</button></div></div><div class="table-scroll" id="employeesTable"></div></article>
+            </div>
+            <section class="analysis-section" id="hrAnalysis"></section>
+          </section>
+
+          <section class="tab-panel" id="tab-finance" data-panel="finance">
+            <div class="section-heading"><div><span class="section-kicker">03 / CONTROL FINANCIERO</span><h2>Margen, ejecución y exposición</h2></div><div class="heading-note"><span class="pulse-line amber"></span><span id="financeNarrative">—</span></div></div>
+            <div class="kpi-grid" id="financeKpis"></div>
+            <div class="dashboard-grid finance-grid">
+              <article class="panel panel-wide chart-panel"><div class="panel-heading"><div><span class="panel-kicker">RENTABILIDAD</span><h3>Utilidad y ROI mensual</h3></div><span class="panel-meta">Indicadores fuente</span></div><div class="chart-wrap chart-lg"><canvas id="profitLineChart"></canvas></div></article>
+              <article class="panel chart-panel"><div class="panel-heading"><div><span class="panel-kicker">DISTRIBUCIÓN</span><h3>Gasto por departamento</h3></div><span class="panel-meta">presupuesto</span></div><div class="chart-wrap chart-lg"><canvas id="spendDonutChart"></canvas></div></article>
+              <article class="panel panel-full table-panel"><div class="panel-heading"><div><span class="panel-kicker">EXPOSICIÓN</span><h3>Proyectos con desviación o pausa</h3></div><span class="panel-meta">ordenados por desviación</span></div><div class="table-scroll" id="projectsTable"></div></article>
+            </div>
+            <section class="analysis-section" id="financeAnalysis"></section>
+          </section>
+
+          <section class="tab-panel" id="tab-marketing" data-panel="marketing">
+            <div class="section-heading"><div><span class="section-kicker">04 / DEMANDA Y CRECIMIENTO</span><h2>Marketing con señal de retorno</h2></div><div class="heading-note"><span class="pulse-line cyan"></span><span id="marketingNarrative">—</span></div></div>
+            <div class="kpi-grid" id="marketingKpis"></div>
+            <div class="dashboard-grid marketing-grid">
+              <article class="panel panel-wide chart-panel"><div class="panel-heading"><div><span class="panel-kicker">EFICIENCIA DE CAMPAÑA</span><h3>Ranking de ROI reportado</h3></div><span class="panel-meta">valor fuente · %</span></div><div class="chart-wrap chart-lg"><canvas id="campaignBarChart"></canvas></div></article>
+              <article class="panel chart-panel"><div class="panel-heading"><div><span class="panel-kicker">EMBUDO</span><h3>Alcance a conversiones</h3></div><span class="panel-meta">todas las campañas</span></div><div class="funnel" id="marketingFunnel"></div></article>
+              <article class="panel panel-full table-panel"><div class="panel-heading"><div><span class="panel-kicker">PORTAFOLIO</span><h3>Campañas y costo por conversión</h3></div><span class="table-note">El ROI se conserva como métrica fuente</span></div><div class="table-scroll" id="campaignsTable"></div></article>
+            </div>
+            <section class="analysis-section" id="marketingAnalysis"></section>
+          </section>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <div class="chatbot" id="chatbot">
+    <button class="chat-trigger" id="chatTrigger" aria-label="Abrir asistente de análisis"><span class="chat-orb"></span><span class="chat-label">Pregúntale a la base</span><span class="chat-chevron">⌃</span></button>
+    <section class="chat-panel" id="chatPanel" hidden aria-label="Asistente de análisis">
+      <div class="chat-header"><div><span class="panel-kicker">ASISTENTE EMPRESA 360</span><h3>Consulta el snapshot</h3></div><button class="close-button" id="chatClose" aria-label="Cerrar asistente">×</button></div>
+      <div class="chat-messages" id="chatMessages"><div class="message assistant">Puedo analizar los datos cargados. Prueba una pregunta sobre salarios, ROI, productividad o clientes.</div></div>
+      <div class="suggested-questions"><button data-question="¿Cuál es el departamento con mayor salario promedio?">Mayor salario promedio</button><button data-question="¿Qué campaña tiene el mejor ROI?">Mejor ROI</button><button data-question="¿Cómo se correlaciona la productividad con la satisfacción?">Productividad y satisfacción</button></div>
+      <form class="chat-form" id="chatForm"><input id="chatInput" placeholder="Escribe una pregunta…" autocomplete="off"><button type="submit" aria-label="Enviar pregunta">→</button></form>
+    </section>
+  </div>
+
+  <div class="modal-backdrop" id="uploadModal" hidden><section class="modal" role="dialog" aria-modal="true" aria-labelledby="uploadTitle"><div class="modal-head"><div><span class="panel-kicker">ACTUALIZACIÓN CONTROLADA</span><h2 id="uploadTitle">Cargar base de datos</h2></div><button class="close-button" id="uploadClose" aria-label="Cerrar ventana">×</button></div><p class="modal-copy">Selecciona un archivo Excel. La nueva base se procesa en este navegador y no se sube a servidores externos.</p><div class="upload-dropzone" id="uploadDropzone"><div class="upload-icon">↥</div><strong>Arrastra un .xlsx o .xls aquí</strong><span>o usa el selector de archivos para continuar</span><button class="secondary-button" id="chooseFileBtn" type="button">Seleccionar archivo</button></div><div id="uploadPreview" hidden></div><div class="upload-progress" id="uploadProgress" hidden><div class="progress-label"><span id="progressText">Procesando…</span><b id="progressValue">0%</b></div><div class="progress-track"><span id="progressFill"></span></div></div><div class="modal-actions"><button class="ghost-button" id="uploadCancel" type="button">Cancelar</button><button class="primary-button" id="applyUpload" type="button" disabled>Reemplazar snapshot</button></div></section></div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="app.js"></script>
+</body>
+</html>

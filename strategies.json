@@ -1,0 +1,87 @@
+{
+  "generatedAt": "2026-12-10T19:26:09",
+  "sourceSha256": "9850202f6915a2ed5ee89a5b55cdd252a3a82304f31b5d43ae8363ed3ba17f33",
+  "methodNote": "Las estrategias se derivan de los indicadores observados en la base. No se inventan metas; deben validarse con la dirección antes de convertirlas en objetivos operativos.",
+  "panels": {
+    "overview": {
+      "narrative": "La empresa muestra una base operativa productiva (81,08 %) y una relación ingresos-gastos positiva, pero la conversión comercial y la cartera activa requieren atención: solo 42 de 100 clientes están activos y 49 de 150 ventas están completadas.",
+      "strategies": [
+        {
+          "title": "Recuperar el pipeline pendiente",
+          "description": "Crear una cadencia semanal para priorizar las 54 ventas pendientes por valor y ejecutivo, con fecha de siguiente acción y causa de bloqueo.",
+          "impact": "Aumentar el cierre efectivo sin elevar inversión de adquisición."
+        },
+        {
+          "title": "Plan de reactivación por sector",
+          "description": "Segmentar los 58 clientes inactivos por sector, valor anual y satisfacción para activar campañas de retorno con mensajes y ofertas diferenciadas.",
+          "impact": "Elevar la proporción de clientes activos y proteger ingresos recurrentes."
+        },
+        {
+          "title": "Tablero de decisiones mensual",
+          "description": "Usar el panel de Indicadores para revisar ingresos, gastos, utilidad, ROI y NPS en una reunión ejecutiva con responsables y fechas.",
+          "impact": "Reducir decisiones reactivas y acelerar la ejecución de acciones."
+        }
+      ]
+    },
+    "hr": {
+      "narrative": "La productividad promedio es 81,08 % y la satisfacción 7,86/10; existe oportunidad de equilibrar carga de trabajo, horas extras y experiencia por departamento.",
+      "strategies": [
+        {
+          "title": "Intervenir focos de horas extras",
+          "description": "Cruzar horas extras, productividad y satisfacción para identificar equipos con esfuerzo alto y retorno bajo; diseñar redistribución y pausas operativas.",
+          "impact": "Reducir riesgo de desgaste sin sacrificar productividad."
+        },
+        {
+          "title": "Mapa de talento por departamento",
+          "description": "Usar la matriz productividad-satisfacción para distinguir referentes, acompañamiento y necesidades de formación.",
+          "impact": "Enfocar capacitación donde puede mover desempeño y retención."
+        },
+        {
+          "title": "Ritual de reconocimiento medible",
+          "description": "Reconocer mejoras trimestrales de productividad y satisfacción con criterios transparentes, evitando premiar solo volumen.",
+          "impact": "Sostener motivación y mejorar la señal de clima interno."
+        }
+      ]
+    },
+    "finance": {
+      "narrative": "Los indicadores acumulan ingresos por $15.595.678 y gastos por $10.510.727; el presupuesto de proyectos está subejecutado en conjunto, aunque conviven sobrecostos individuales y proyectos pausados o cancelados.",
+      "strategies": [
+        {
+          "title": "Semáforo de sobrecostos",
+          "description": "Priorizar proyectos donde Gasto Real supera Presupuesto y exigir una causa, responsable y fecha de corrección antes del siguiente comité.",
+          "impact": "Contener desviaciones y mejorar previsibilidad de caja."
+        },
+        {
+          "title": "Revisión de proyectos pausados",
+          "description": "Reevaluar los 13 proyectos pausados y 15 cancelados para recuperar presupuesto liberable o reactivar solo los casos con avance y retorno claros.",
+          "impact": "Liberar capital y capacidad de equipos."
+        },
+        {
+          "title": "Forecast rodante de 90 días",
+          "description": "Actualizar mensualmente ingresos, gastos y utilidad con un escenario base y uno de presión, usando el histórico de Indicadores.",
+          "impact": "Mejorar anticipación financiera sin depender solo del cierre mensual."
+        }
+      ]
+    },
+    "marketing": {
+      "narrative": "La inversión agregada es $787.231 con 12.172 conversiones; la campaña Blog / Email lidera el ROI reportado, pero la dispersión de resultados hace necesario validar fórmula, atribución y calidad de conversiones.",
+      "strategies": [
+        {
+          "title": "Escalar lo que convierte",
+          "description": "Auditar la campaña Blog / Email de mayor ROI reportado, replicar su propuesta en una prueba controlada y vigilar saturación de audiencia.",
+          "impact": "Maximizar conversiones antes de aumentar el gasto total."
+        },
+        {
+          "title": "Validar atribución de ROI",
+          "description": "Documentar qué ingresos y ventanas de atribución alimentan ROI Campaña (%) para evitar decisiones basadas en métricas no comparables.",
+          "impact": "Mejorar la calidad de la inversión y la comparabilidad entre canales."
+        },
+        {
+          "title": "Portafolio por costo-conversión",
+          "description": "Clasificar campañas por inversión, conversiones y costo por conversión; mantener, optimizar o detener cada una con una regla explícita.",
+          "impact": "Reducir desperdicio y orientar presupuesto a eficiencia."
+        }
+      ]
+    }
+  }
+}
